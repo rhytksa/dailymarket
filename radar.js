@@ -43,13 +43,16 @@
       }).format(new Date(s + 'T12:00:00+09:00'));
     } catch (e) { return s; }
   };
-  var koTime = function (iso) {
-    try {
-      return new Intl.DateTimeFormat('ko-KR', {
-        timeZone: 'Asia/Seoul', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit'
-      }).format(new Date(iso)) + ' KST';
-    } catch (e) { return ''; }
+  var KST_MS = 9 * 36e5;
+  var pad2 = function (n) { return String(n).padStart(2, '0'); };
+  var kstStamp = function (iso, full) {
+    var t = Date.parse(String(iso == null ? '' : iso).replace(' ', 'T'));
+    if (!isFinite(t)) return '';
+    var d = new Date(t + KST_MS);
+    return (full ? d.getUTCFullYear() + '년 ' : '') + (d.getUTCMonth() + 1) + '월 ' + d.getUTCDate() + '일 '
+      + pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes()) + ':' + pad2(d.getUTCSeconds()) + ' KST';
   };
+  var koTime = function (iso) { return kstStamp(iso, false); };
   var todayKST = function () {
     try {
       return new Intl.DateTimeFormat('en-CA', {
@@ -306,7 +309,7 @@
         var t = w.url ? '<a href="' + safeurl(w.url) + '" target="_blank" rel="noopener noreferrer">' + esc(w.title) + '</a>' : '<strong>' + esc(w.title) + '</strong>';
         return '<li>' + t + (w.detail ? ' — ' + esc(w.detail) : '') + '</li>';
       }).join('');
-      el.innerHTML = '<article><div class="eyebrow">장 요약 · MARKET RADAR · ' + esc(koDate(b.asOf)) + '</div>'
+      el.innerHTML = '<article>' + ((b.updatedAt || b.generatedAt) ? '<div class="pubtime"><span class="pubtime-k">집계</span><time datetime="' + esc(b.updatedAt || b.generatedAt) + '">' + esc(kstStamp(b.updatedAt || b.generatedAt, true)) + '</time></div>' : '') + '<div class="eyebrow">장 요약 · MARKET RADAR · ' + esc(koDate(b.asOf)) + '</div>'
         + '<h1>' + esc(b.title) + '</h1>'
         + '<p class="muted">' + esc(sg.trend) + ' · ' + esc(sg.vol) + ' · 확인 시각 ' + esc(koTime(b.updatedAt)) + '</p>'
         + '<div class="metrics four">' + ORDER.map(function (k) { return metricCard(b, k); }).join('') + '</div>'

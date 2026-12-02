@@ -82,7 +82,7 @@ def run(path, fixture, radar_dates, has_radar, h1, h2):
     return json.loads(out)
 
 
-def art(date, slot=None, label=None):
+def art(date, slot=None, label=None, published_at=None, updated_at=None):
     a = {
         "date": date,
         "title": "t",
@@ -99,6 +99,10 @@ def art(date, slot=None, label=None):
         a["slot"] = slot
     if label is not None:
         a["slotLabel"] = label
+    if published_at is not None:
+        a["publishedAt"] = published_at
+    if updated_at is not None:
+        a["updatedAt"] = updated_at
     return a
 
 
@@ -182,6 +186,58 @@ CASES.append({
     "h2": "2026-12-02~summary",
 })
 
+# 8-11. publishedAt rendering (upload timestamp)
+CASES.append({
+    "name": "업로드 시각: 오프셋 + 수정 시각",
+    "file": "index.html",
+    "fixture": [art("2026-12-02", published_at="2026-12-02T22:50:14+09:00",
+                    updated_at="2026-12-02T23:05:02+09:00")],
+    "radar": ["2026-12-02"],
+    "has_radar": True,
+    "h1": "2026-12-02",
+    "h2": "2026-12-02",
+})
+
+CASES.append({
+    "name": "업로드 시각: UTC(Z) 표기를 KST로 변환",
+    "file": "index.html",
+    "fixture": [art("2026-12-02", published_at="2026-12-02T14:14:30Z")],
+    "radar": [],
+    "has_radar": False,
+    "h1": "2026-12-02",
+    "h2": "2026-12-02",
+})
+
+CASES.append({
+    "name": "업로드 시각: 공백 구분 표기",
+    "file": "index.html",
+    "fixture": [art("2026-12-02", published_at="2026-12-02 08:05:07")],
+    "radar": [],
+    "has_radar": False,
+    "h1": "2026-12-02",
+    "h2": "2026-12-02",
+})
+
+CASES.append({
+    "name": "업로드 시각: 값이 없으면 표시 안 함",
+    "file": "index.html",
+    "fixture": [art("2026-12-02")],
+    "radar": [],
+    "has_radar": False,
+    "h1": "2026-12-02",
+    "h2": "2026-12-02",
+})
+
+CASES.append({
+    "name": "업로드 시각: 코인 기사",
+    "file": "crypto.html",
+    "fixture": [art("2026-12-02", published_at="2026-12-02T23:14:30+09:00")],
+    "radar": [],
+    "has_radar": False,
+    "h1": "2026-12-02",
+    "h2": "2026-12-02",
+})
+
 ok = True
 for c in CASES:
     try:
@@ -228,6 +284,104 @@ def eyebrow(case):
 # eyebrow must use the readable label, including for the u1 alias
 for c in CASES[:1] + CASES[1:2]:
     print("  eyebrow:", eyebrow(c))
+
+def check_pub(case, key, stamp, updated=None, top=True):
+    global ok
+    h = case["result"][key] or ""
+    if 'class="pubtime"' not in h:
+        print("  !! FAIL", case["name"], key, "pubtime block missing")
+        ok = False
+        return
+    if stamp not in h:
+        print("  !! FAIL", case["name"], key, "expected stamp", stamp)
+        ok = False
+    if updated is not None:
+        if updated not in h:
+            print("  !! FAIL", case["name"], key, "expected update note", updated)
+            ok = False
+    elif 'pubtime-u' in h:
+        print("  !! FAIL", case["name"], key, "unexpected update note")
+        ok = False
+    if top:
+        if not (h.index('class="pubtime"') < h.index('class="eyebrow"')):
+            print("  !! FAIL", case["name"], key, "timestamp is not above the eyebrow")
+            ok = False
+
+
+check_pub(CASES[7], "main2", "2026년 12월 2일 22:50:14 KST", "수정 12월 2일 23:05:02")
+check_pub(CASES[8], "main2", "2026년 12월 2일 23:14:30 KST")
+check_pub(CASES[9], "main2", "2026년 12월 2일 08:05:07 KST")
+check_pub(CASES[11], "main2", "2026년 12월 2일 23:14:30 KST")
+if 'class="pubtime"' in (CASES[10]["result"]["main2"] or ""):
+    print("  !! FAIL", CASES[10]["name"], "pubtime rendered without publishedAt")
+    ok = False
+if 'datetime="2026-12-02T22:50:14+09:00"' not in (CASES[7]["result"]["main2"] or ""):
+    print("  !! FAIL machine-readable datetime missing")
+    ok = False
+
+# --- radar.js: the 장 요약 (summary) slot must show the aggregation timestamp ---
+RADAR_PREFIX = r"""
+var document={querySelector:function(){return null},querySelectorAll:function(){return []},
+  createElement:function(){return {}} };
+var window={};
+var location={hash:''};
+var BRIEF = BRIEF_FIXTURE;
+function fetch(){ return Promise.resolve({ok:true,json:function(){return Promise.resolve(BRIEF)}}); }
+"""
+
+RADAR_SUFFIX = r"""
+var __el={innerHTML:'',querySelector:function(){return null},querySelectorAll:function(){return []}};
+window.RADAR.slot(__el, '2026-12-02');
+"""
+
+
+def run_radar(brief):
+    src = open('radar.js', encoding='utf-8').read()
+    prog = RADAR_PREFIX.replace('BRIEF_FIXTURE', json.dumps(brief, ensure_ascii=False)) + src + RADAR_SUFFIX
+    ctx = quickjs.Context()
+    ctx.eval(prog)
+    for _ in range(50):
+        if not ctx.execute_pending_job():
+            break
+    return ctx.eval('__el.innerHTML')
+
+
+def brief_fixture(**stamps):
+    b = {
+        "asOf": "2026-12-02",
+        "title": "한·미 주요 시장 지표 자동 집계",
+        "summary": "요약",
+        "metrics": [{"key": "kospi", "value": 5348.86, "previous": 5284.4, "date": "2026-12-02"}],
+        "news": [],
+        "watch": [],
+    }
+    b.update(stamps)
+    return {"briefs": [b], "available": True}
+
+
+for name, stamps, want in [
+    ("레이더 요약: updatedAt", {"updatedAt": "2026-12-02T08:16:47.994622Z"}, "2026년 12월 2일 17:16:47 KST"),
+    ("레이더 요약: generatedAt", {"generatedAt": "2026-12-02T08:16:47Z"}, "2026년 12월 2일 17:16:47 KST"),
+]:
+    try:
+        h = run_radar(brief_fixture(**stamps))
+    except Exception as e:  # noqa: BLE001
+        print("FAIL", name, "error:", e)
+        ok = False
+        continue
+    if 'class="pubtime"' not in h or want not in h:
+        print("  !! FAIL", name, "stamp missing")
+        ok = False
+    elif not (h.index('class="pubtime"') < h.index('class="eyebrow"')):
+        print("  !! FAIL", name, "stamp is not at the top")
+        ok = False
+    else:
+        print(name, "→", want)
+
+h = run_radar(brief_fixture())
+if 'class="pubtime"' in h:
+    print("  !! FAIL 레이더 요약: 시각이 없는데 표시됨")
+    ok = False
 
 print("OK" if ok else "SOME TESTS FAILED")
 sys.exit(0 if ok else 1)
