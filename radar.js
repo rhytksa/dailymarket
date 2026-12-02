@@ -311,7 +311,7 @@
       }).join('');
       el.innerHTML = '<article>' + ((b.updatedAt || b.generatedAt) ? '<div class="pubtime"><span class="pubtime-k">집계</span><time datetime="' + esc(b.updatedAt || b.generatedAt) + '">' + esc(kstStamp(b.updatedAt || b.generatedAt, true)) + '</time></div>' : '') + '<div class="eyebrow">장 요약 · MARKET RADAR · ' + esc(koDate(b.asOf)) + '</div>'
         + '<h1>' + esc(b.title) + '</h1>'
-        + '<p class="muted">' + esc(sg.trend) + ' · ' + esc(sg.vol) + ' · 확인 시각 ' + esc(koTime(b.updatedAt)) + '</p>'
+        + '<p class="muted">' + esc(sg.trend) + ' · ' + esc(sg.vol) + '</p>'
         + '<div class="metrics four">' + ORDER.map(function (k) { return metricCard(b, k); }).join('') + '</div>'
         + '<div class="summary"><strong>오늘의 장 정리</strong><p>' + esc(b.summary) + '</p></div>'
         + (watch ? '<h2>다음에 볼 변수</h2><ul class="radar-watch">' + watch + '</ul>' : '')
