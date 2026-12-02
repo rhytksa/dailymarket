@@ -320,5 +320,13 @@
     });
   }
 
-  window.RADAR = { view: view, strip: strip, slot: summarySlot, source: SRC };
+  window.RADAR = {
+    view: view,
+    strip: strip,
+    slot: summarySlot,
+    source: SRC,
+    dates: function () {
+      return load().then(function (data) { return data.briefs.map(function (b) { return b.asOf; }); });
+    }
+  };
 })();
