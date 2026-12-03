@@ -70,6 +70,34 @@ window.PERFORMANCE_DATA = {
       "article": "crypto.html#2026-12-03~morning",
       "baseline": null,
       "observations": {}
+    },
+    {
+      "id": "2026-12-03~lunch~KR~000660",
+      "symbol": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "currency": "KRW",
+      "view": "기존 관심 유지",
+      "date": "2026-12-03",
+      "slot": "lunch",
+      "recommendedAt": "2026-12-03T05:38:08Z",
+      "article": "index.html#2026-12-03~lunch",
+      "baseline": null,
+      "observations": {}
+    },
+    {
+      "id": "2026-12-03~lunch~KR~009150",
+      "symbol": "009150",
+      "name": "삼성전기",
+      "market": "KR",
+      "currency": "KRW",
+      "view": "조정 후 관찰",
+      "date": "2026-12-03",
+      "slot": "lunch",
+      "recommendedAt": "2026-12-03T05:38:08Z",
+      "article": "index.html#2026-12-03~lunch",
+      "baseline": null,
+      "observations": {}
     }
   ]
 };
