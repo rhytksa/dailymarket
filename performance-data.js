@@ -12,7 +12,11 @@ window.PERFORMANCE_DATA = {
       "slot": "morning",
       "recommendedAt": "2026-12-03T07:43:26+09:00",
       "article": "index.html#2026-12-03~morning",
-      "baseline": null,
+      "baseline": {
+        "price": 477.52,
+        "at": "2026-12-04T06:00:00+09:00",
+        "source": "https://www.marketwatch.com/data-news/amgen-inc-stock-outperforms-competitors-despite-losses-on-the-day-cba3b03f-8f1870e4fc58"
+      },
       "observations": {}
     },
     {
@@ -108,7 +112,11 @@ window.PERFORMANCE_DATA = {
       "slot": "lunch",
       "recommendedAt": "2026-12-03T05:38:08Z",
       "article": "index.html#2026-12-03~lunch",
-      "baseline": null,
+      "baseline": {
+        "price": 1060000,
+        "at": "2026-12-03T15:30:00+09:00",
+        "source": "https://m.samsungsem.com/kr/about-us/investor-relations/stock.do"
+      },
       "observations": {}
     },
     {
@@ -136,6 +144,34 @@ window.PERFORMANCE_DATA = {
       "slot": "close",
       "recommendedAt": "2026-12-03T08:03:18Z",
       "article": "index.html#2026-12-03~close",
+      "baseline": null,
+      "observations": {}
+    },
+    {
+      "id": "2026-12-04~morning~KR~000660",
+      "symbol": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "currency": "KRW",
+      "view": "기존 관심 유지",
+      "date": "2026-12-04",
+      "slot": "morning",
+      "recommendedAt": "2026-12-03T22:52:26Z",
+      "article": "index.html#2026-12-04~morning",
+      "baseline": null,
+      "observations": {}
+    },
+    {
+      "id": "2026-12-04~morning~US~MU",
+      "symbol": "MU",
+      "name": "마이크론",
+      "market": "US",
+      "currency": "USD",
+      "view": "신규 조건부 관심",
+      "date": "2026-12-04",
+      "slot": "morning",
+      "recommendedAt": "2026-12-03T22:52:26Z",
+      "article": "index.html#2026-12-04~morning",
       "baseline": null,
       "observations": {}
     }
