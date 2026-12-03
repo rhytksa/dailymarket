@@ -26,7 +26,11 @@ window.PERFORMANCE_DATA = {
       "slot": "morning",
       "recommendedAt": "2026-12-03T07:43:26+09:00",
       "article": "index.html#2026-12-03~morning",
-      "baseline": null,
+      "baseline": {
+        "price": 1337000,
+        "at": "2026-12-03T15:30:00+09:00",
+        "source": "https://www.yna.co.kr/view/AKR20261203156000008"
+      },
       "observations": {}
     },
     {
@@ -40,7 +44,11 @@ window.PERFORMANCE_DATA = {
       "slot": "morning",
       "recommendedAt": "2026-12-03T07:43:26+09:00",
       "article": "index.html#2026-12-03~morning",
-      "baseline": null,
+      "baseline": {
+        "price": 201000,
+        "at": "2026-12-03T15:30:00+09:00",
+        "source": "https://www.yna.co.kr/view/AKR20261203156000008"
+      },
       "observations": {}
     },
     {
@@ -82,7 +90,11 @@ window.PERFORMANCE_DATA = {
       "slot": "lunch",
       "recommendedAt": "2026-12-03T05:38:08Z",
       "article": "index.html#2026-12-03~lunch",
-      "baseline": null,
+      "baseline": {
+        "price": 1337000,
+        "at": "2026-12-03T15:30:00+09:00",
+        "source": "https://www.yna.co.kr/view/AKR20261203156000008"
+      },
       "observations": {}
     },
     {
@@ -96,6 +108,34 @@ window.PERFORMANCE_DATA = {
       "slot": "lunch",
       "recommendedAt": "2026-12-03T05:38:08Z",
       "article": "index.html#2026-12-03~lunch",
+      "baseline": null,
+      "observations": {}
+    },
+    {
+      "id": "2026-12-03~close~KR~000660",
+      "symbol": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "currency": "KRW",
+      "view": "기존 관심 유지",
+      "date": "2026-12-03",
+      "slot": "close",
+      "recommendedAt": "2026-12-03T08:03:18Z",
+      "article": "index.html#2026-12-03~close",
+      "baseline": null,
+      "observations": {}
+    },
+    {
+      "id": "2026-12-03~close~KR~010120",
+      "symbol": "010120",
+      "name": "LS ELECTRIC",
+      "market": "KR",
+      "currency": "KRW",
+      "view": "신규 조건부 관심",
+      "date": "2026-12-03",
+      "slot": "close",
+      "recommendedAt": "2026-12-03T08:03:18Z",
+      "article": "index.html#2026-12-03~close",
       "baseline": null,
       "observations": {}
     }
