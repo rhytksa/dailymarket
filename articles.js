@@ -475,7 +475,8 @@ window.ARTICLES = [
         "name": "금융위원회 · 11월 26일 자본시장 개혁기구 구성 논의",
         "url": "https://fsc.go.kr/po010106/88245?curPage=1&srchBeginDt=&srchEndDt=&srchCtgry=&srchKey=&srchText="
       }
-    ]
+    ],
+    "publishedAt": "2026-12-03T08:03:18Z"
   },
   {
     "date": "2026-12-03",
