@@ -470,7 +470,8 @@ window.ARTICLES = [
         "name": "기존 코인 12/4 야간판 · Fortune 20:00 KST 관측",
         "url": "https://rhytksa.github.io/dailymarket/crypto.html#2026-12-04~night"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-04T23:02:48Z"
   },
   {
     "date": "2026-12-04",
