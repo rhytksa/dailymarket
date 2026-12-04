@@ -174,6 +174,34 @@ window.PERFORMANCE_DATA = {
       "article": "index.html#2026-12-04~morning",
       "baseline": null,
       "observations": {}
+    },
+    {
+      "id": "2026-12-04~midday~KR~000660",
+      "symbol": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "currency": "KRW",
+      "view": "기존 관심 유지",
+      "date": "2026-12-04",
+      "slot": "midday",
+      "recommendedAt": "2026-12-04T03:32:21Z",
+      "article": "index.html#2026-12-04~midday",
+      "baseline": null,
+      "observations": {}
+    },
+    {
+      "id": "2026-12-04~midday~KR~272210",
+      "symbol": "272210",
+      "name": "한화시스템",
+      "market": "KR",
+      "currency": "KRW",
+      "view": "신규 조건부 관심",
+      "date": "2026-12-04",
+      "slot": "midday",
+      "recommendedAt": "2026-12-04T03:32:21Z",
+      "article": "index.html#2026-12-04~midday",
+      "baseline": null,
+      "observations": {}
     }
   ]
 };
