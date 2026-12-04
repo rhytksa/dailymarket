@@ -269,7 +269,8 @@ window.ARTICLES = [
         "name": "CoinDesk · 강달러와 암호 위험",
         "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-04T16:07:35Z"
   },
   {
     "date": "2026-12-03",
