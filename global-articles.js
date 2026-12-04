@@ -586,7 +586,8 @@ window.ARTICLES = [
         "name": "기존 해외 12/4 마감판",
         "url": "https://rhytksa.github.io/dailymarket/global.html#2026-12-04~close"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-04T22:32:52Z"
   },
   {
     "date": "2026-12-04",
