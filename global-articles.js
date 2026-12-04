@@ -291,6 +291,7 @@ window.ARTICLES = [
         "name": "미국 노동통계국 · 12월 발표 일정",
         "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-04T08:26:12Z"
   }
 ];
