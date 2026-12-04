@@ -407,7 +407,8 @@ window.ARTICLES = [
         "name": "아시아경제 · 08:09 개장 전망",
         "url": "https://www.asiae.co.kr/en/article/2026120408064946483"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-04T03:32:21Z"
   },
   {
     "date": "2026-12-04",
