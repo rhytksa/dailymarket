@@ -35,7 +35,13 @@ window.PERFORMANCE_DATA = {
         "at": "2026-12-03T15:30:00+09:00",
         "source": "https://www.yna.co.kr/view/AKR20261203156000008"
       },
-      "observations": {}
+      "observations": {
+        "1": {
+          "price": 1253000,
+          "at": "2026-12-04T15:30:00+09:00",
+          "source": "https://www.yna.co.kr/view/AKR20261204135100008"
+        }
+      }
     },
     {
       "id": "2026-12-03~morning~KR~005930",
@@ -53,7 +59,13 @@ window.PERFORMANCE_DATA = {
         "at": "2026-12-03T15:30:00+09:00",
         "source": "https://www.yna.co.kr/view/AKR20261203156000008"
       },
-      "observations": {}
+      "observations": {
+        "1": {
+          "price": 188800,
+          "at": "2026-12-04T15:30:00+09:00",
+          "source": "https://www.yna.co.kr/view/AKR20261204135100008"
+        }
+      }
     },
     {
       "id": "2026-12-03~morning~CRYPTO~BTC",
@@ -99,7 +111,13 @@ window.PERFORMANCE_DATA = {
         "at": "2026-12-03T15:30:00+09:00",
         "source": "https://www.yna.co.kr/view/AKR20261203156000008"
       },
-      "observations": {}
+      "observations": {
+        "1": {
+          "price": 1253000,
+          "at": "2026-12-04T15:30:00+09:00",
+          "source": "https://www.yna.co.kr/view/AKR20261204135100008"
+        }
+      }
     },
     {
       "id": "2026-12-03~lunch~KR~009150",
@@ -117,7 +135,13 @@ window.PERFORMANCE_DATA = {
         "at": "2026-12-03T15:30:00+09:00",
         "source": "https://m.samsungsem.com/kr/about-us/investor-relations/stock.do"
       },
-      "observations": {}
+      "observations": {
+        "1": {
+          "price": 965000,
+          "at": "2026-12-04T15:30:00+09:00",
+          "source": "https://www.kokstock.com/stock/item.asp?item_cd=009150"
+        }
+      }
     },
     {
       "id": "2026-12-03~close~KR~000660",
@@ -130,7 +154,11 @@ window.PERFORMANCE_DATA = {
       "slot": "close",
       "recommendedAt": "2026-12-03T08:03:18Z",
       "article": "index.html#2026-12-03~close",
-      "baseline": null,
+      "baseline": {
+        "price": 1253000,
+        "at": "2026-12-04T15:30:00+09:00",
+        "source": "https://www.yna.co.kr/view/AKR20261204135100008"
+      },
       "observations": {}
     },
     {
@@ -144,7 +172,11 @@ window.PERFORMANCE_DATA = {
       "slot": "close",
       "recommendedAt": "2026-12-03T08:03:18Z",
       "article": "index.html#2026-12-03~close",
-      "baseline": null,
+      "baseline": {
+        "price": 155700,
+        "at": "2026-12-04T15:30:00+09:00",
+        "source": "https://stock.mk.co.kr/price/foreigner/KR7010120004"
+      },
       "observations": {}
     },
     {
@@ -158,7 +190,11 @@ window.PERFORMANCE_DATA = {
       "slot": "morning",
       "recommendedAt": "2026-12-03T22:52:26Z",
       "article": "index.html#2026-12-04~morning",
-      "baseline": null,
+      "baseline": {
+        "price": 1253000,
+        "at": "2026-12-04T15:30:00+09:00",
+        "source": "https://www.yna.co.kr/view/AKR20261204135100008"
+      },
       "observations": {}
     },
     {
@@ -186,7 +222,11 @@ window.PERFORMANCE_DATA = {
       "slot": "midday",
       "recommendedAt": "2026-12-04T03:32:21Z",
       "article": "index.html#2026-12-04~midday",
-      "baseline": null,
+      "baseline": {
+        "price": 1253000,
+        "at": "2026-12-04T15:30:00+09:00",
+        "source": "https://www.yna.co.kr/view/AKR20261204135100008"
+      },
       "observations": {}
     },
     {
