@@ -17,7 +17,13 @@ window.PERFORMANCE_DATA = {
         "at": "2026-12-04T06:00:00+09:00",
         "source": "https://www.marketwatch.com/data-news/amgen-inc-stock-outperforms-competitors-despite-losses-on-the-day-cba3b03f-8f1870e4fc58"
       },
-      "observations": {}
+      "observations": {
+        "1": {
+          "price": 485.35,
+          "at": "2026-12-05T06:00:00+09:00",
+          "source": "https://www.marketwatch.com/data-news/amgen-inc-stock-outperforms-competitors-on-strong-trading-day-55c7259c-6d777ef6bb65"
+        }
+      }
     },
     {
       "id": "2026-12-03~morning~KR~000660",
@@ -240,6 +246,34 @@ window.PERFORMANCE_DATA = {
       "slot": "midday",
       "recommendedAt": "2026-12-04T03:32:21Z",
       "article": "index.html#2026-12-04~midday",
+      "baseline": null,
+      "observations": {}
+    },
+    {
+      "id": "2026-12-05~close~US~S",
+      "symbol": "S",
+      "name": "SentinelOne",
+      "market": "US",
+      "currency": "USD",
+      "view": "조건부 관찰",
+      "date": "2026-12-05",
+      "slot": "close",
+      "recommendedAt": "2026-12-04T22:32:52Z",
+      "article": "global.html#2026-12-05~close",
+      "baseline": null,
+      "observations": {}
+    },
+    {
+      "id": "2026-12-05~close~US~ULTA",
+      "symbol": "ULTA",
+      "name": "Ulta Beauty",
+      "market": "US",
+      "currency": "USD",
+      "view": "조건부 관찰",
+      "date": "2026-12-05",
+      "slot": "close",
+      "recommendedAt": "2026-12-04T22:32:52Z",
+      "article": "global.html#2026-12-05~close",
       "baseline": null,
       "observations": {}
     }
