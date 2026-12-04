@@ -210,6 +210,43 @@ window.RUMOR_DATA = {
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-04-crypto-cryptography-risk",
+      "market": "crypto",
+      "title": "AI 연구로 비트코인 암호 체계가 곧 무력화될 수 있다는 우려",
+      "grade": "C",
+      "status": "일부 확인",
+      "sourceAt": "2026-12-04T11:31:00Z",
+      "firstSeenAt": "2026-12-04T16:07:35Z",
+      "updatedAt": "2026-12-04T16:07:35Z",
+      "claim": "암호 기술 일부에 영향을 주는 연구 결과에 대한 미국 정부 공동 발표가 있었다는 The Block 보도 이후 암호자산 안전성 우려가 확대됐습니다.",
+      "verification": "공동 발표를 인용한 언론은 즉각적이고 광범위한 위협은 아니라는 평가도 함께 전했습니다. 정부 원문 직접 열람은 접근 제한으로 미완료. 비트코인 개인키 해독이나 네트워크 해킹이 현실화됐다는 증거는 확인하지 못했습니다.",
+      "related": [
+        "BTC",
+        "ETH",
+        "블록체인 보안"
+      ],
+      "ifTrue": "실질적인 암호 취약점이 검증되면 네트워크 보안 대응과 자산 보관 위험을 재평가해야 합니다.",
+      "ifFalse": "과장된 공포가 완화될 수 있으나 ETF 환매 및 금리 등 다른 위험은 남습니다.",
+      "next": "정부 원문, 독립 암호학 검증, 비트코인 및 이더리움 개발자 공식 대응, ETF 수급 확인.",
+      "sources": [
+        {
+          "name": "The Block · 공동 발표 인용",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
+        },
+        {
+          "name": "조선비즈 · 암호 안전성 우려",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/04/4HGABKVI5ZCKNF46G7IOP6U7B4/"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-04T16:07:35Z",
+          "text": "공동 발표 보도와 실제 공격 성공 여부를 구분하여 최초 등록. 즉각적인 비트코인 해킹 증거 미확인."
+        }
+      ],
+      "priceTrack": []
     }
   ],
   "reviews": [
@@ -313,6 +350,20 @@ window.RUMOR_DATA = {
       "next": "기업별 실제 수주 및 실적, 수출 허가, 미국 고용과 국채금리의 이후 변화.",
       "note": "해외주식 페이지 개편 특집. 기존 12/4 아침판 자료 기반의 사후 학습 정리로 최신 시세 또는 원래 추천 근거의 변경이 아닙니다.",
       "publishedAt": "2026-12-04T08:29:28Z"
+    },
+    {
+      "market": "crypto",
+      "date": "2026-12-04",
+      "slot": "night",
+      "rumorIds": [
+        "2026-12-04-crypto-cryptography-risk"
+      ],
+      "facts": "12/4 20:00 KST BTC $51,155.84(-3.25%), ETH $1,564.63(+2.52%). 12/3 미국 BTC·ETH 현물 ETF 순유출 각각 7.156억·1.553억 달러. 미국 11월 비농업고용 -6천 명, 실업률 4.0%.",
+      "rumors": "암호 안전성 우려는 실제 해킹 확인과 구분해야 합니다. 기존 FalconX 자금조달설은 별도 신규 검증자료 미확인.",
+      "verdict": "고용 발표 후 일시 반등이 보도됐지만 ETF 유출과 보안 위험이 해소되지는 않았습니다. 신규 관심 코인 없이 기존 관찰 유지.",
+      "next": "공식 기술 검증 및 대응, ETF 순유입 전환, 가격 안정, 금리·달러 반응.",
+      "note": "12/5 새벽 사후 보완. 12/4 야간 당시 실제 동시점 가격 및 UTC 일봉 기준가 미확인.",
+      "publishedAt": "2026-12-04T16:07:35Z"
     }
   ]
 };
