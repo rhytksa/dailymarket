@@ -219,9 +219,9 @@ window.RUMOR_DATA = {
       "status": "일부 확인",
       "sourceAt": "2026-12-04T11:31:00Z",
       "firstSeenAt": "2026-12-04T16:07:35Z",
-      "updatedAt": "2026-12-04T16:07:35Z",
+      "updatedAt": "2026-12-04T23:02:48Z",
       "claim": "암호 기술 일부에 영향을 주는 연구 결과에 대한 미국 정부 공동 발표가 있었다는 The Block 보도 이후 암호자산 안전성 우려가 확대됐습니다.",
-      "verification": "공동 발표를 인용한 언론은 즉각적이고 광범위한 위협은 아니라는 평가도 함께 전했습니다. 정부 원문 직접 열람은 접근 제한으로 미완료. 비트코인 개인키 해독이나 네트워크 해킹이 현실화됐다는 증거는 확인하지 못했습니다.",
+      "verification": "12/2 NSA·CISA·ONCD 공동성명 원문을 직접 확인했습니다. 기존 암호 일부에 영향을 주는 연구 결과가 있다는 발표는 공식 확인됐으나 즉각적이고 광범위한 위협은 아니라는 정부 평가도 명시돼 있습니다. 비트코인 개인키 해독이나 네트워크 공격 성공은 확인되지 않았습니다. 개발자 9명의 서명 우선순위 성명은 제안 단계이며 완료된 업그레이드가 아닙니다.",
       "related": [
         "BTC",
         "ETH",
@@ -238,12 +238,28 @@ window.RUMOR_DATA = {
         {
           "name": "조선비즈 · 암호 안전성 우려",
           "url": "https://biz.chosun.com/stock/finance/2026/12/04/4HGABKVI5ZCKNF46G7IOP6U7B4/"
+        },
+        {
+          "name": "NSA·CISA·ONCD · 12/2 공식 공동성명",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        },
+        {
+          "name": "Delving Bitcoin · 12/3 개발자 9명 공동성명",
+          "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166"
+        },
+        {
+          "name": "Solana Foundation · 12/3 공식 양자내성 전환 계획",
+          "url": "https://solana.com/news/solana-is-going-post-quantum"
         }
       ],
       "history": [
         {
           "at": "2026-12-04T16:07:35Z",
           "text": "공동 발표 보도와 실제 공격 성공 여부를 구분하여 최초 등록. 즉각적인 비트코인 해킹 증거 미확인."
+        },
+        {
+          "at": "2026-12-04T23:02:48Z",
+          "text": "정부 원문·개발자 성명·Solana Foundation 공개 계획 직접 확인. 기존 C등급·일부 확인 유지: 원래 주장(암호 체계의 임박한 무력화)은 미확정이며 경고와 대응 계획만 확인됨."
         }
       ],
       "priceTrack": []
@@ -417,6 +433,20 @@ window.RUMOR_DATA = {
       "next": "NVIDIA 10-Q, FOMC, CPI, 브로드컴 실적, AI 실제 주문 및 기업별 수익성.",
       "note": "미국 거래일 12/4와 한국 게시일 12/5를 분리했습니다. 개별 등락 원인의 정확한 기여도는 미확인.",
       "publishedAt": "2026-12-04T22:32:52Z"
+    },
+    {
+      "market": "crypto",
+      "date": "2026-12-05",
+      "slot": "morning",
+      "rumorIds": [
+        "2026-12-04-crypto-cryptography-risk"
+      ],
+      "facts": "07:14 보도 FMP·CoinGecko 관측 BTC $48,239(-8.57%), ETH $1,520.07(-5.68%), SOL $61.40(-10.74%), XRP $0.7732(-9.5%). 07:53에는 BTC $45,000·ETH $1,400 하회 보도. Farside 12/3 BTC·ETH ETF 순유출 7.156억·1.553억 달러, 12/4 미집계. 정부 공동성명·개발자 대응 및 Metaplanet 공식 정책 확인.",
+      "rumors": "비트코인 암호 체계가 이미 무력화됐거나 즉각적으로 무력화될 것이라는 주장은 확인되지 않았습니다. Metaplanet의 보유 BTC 약 15% 매도 가이드라인은 공식 정책이나 실제 매도 실행은 미확정입니다. FalconX 기존 자금조달설의 새 확정 자료 미확인.",
+      "verdict": "보안 개선 계획은 긍정적 진전이나 실제 구현 전까지 기술 및 수급 위험이 큽니다. 신규 추천 없이 기존 BTC·ETH 관찰 유지, SOL은 기술 대응 비교 학습 대상으로 관찰.",
+      "next": "BTC 제안·채택, SOL 메인넷 실제 전환, 12/4 ETF 확정 집계, 주말 가격·청산 및 거래량, Metaplanet 후속 보유 공시.",
+      "note": "08:00 동시점 시세 및 정확한 UTC 일봉 기준가는 미확인. 이전 기사의 사실 확인 상태를 사후 수정하지 않고 이번 검증 결과만 추가.",
+      "publishedAt": "2026-12-04T23:02:48Z"
     }
   ]
 };
