@@ -3,7 +3,7 @@ window.ARTICLES = [
     "date": "2026-12-05",
     "slot": "night",
     "slotLabel": "야간",
-    "title": "비트코인 4만2천 달러 부근…저녁 이후 추가 급락, 롱 청산 33억 달러",
+    "title": "비트코인 4만2천 달러 부근…저녁 이후 추가 급락, 강제청산 33억 달러",
     "subtitle": "코인 야간판 · 23:00 예약 / 23:00:04 실행",
     "scheduledAt": "2026-12-05T23:00:00+09:00",
     "executedAt": "2026-12-05T23:00:04+09:00",
@@ -378,7 +378,7 @@ window.ARTICLES = [
         {
           "subject": "ETH: 저녁 이후 BTC보다 큰 구간 낙폭",
           "observed": "ETH $1,283.70(-19.29%/24h), 저녁 17:42 $1,412 대비 약 -9.1%.",
-          "event": "미국 ETH 현물 ETF 12/4 약 -$70M, ETH 롱 청산 약 $614M.",
+          "event": "미국 ETH 현물 ETF 12/4 약 -$70M, ETH 전체 선물 청산 약 $614M.",
           "chain": [
             "ETF 환매와 위험회피",
             "BTC 하락에 동반된 ETH 매도",
@@ -456,7 +456,7 @@ window.ARTICLES = [
           "refs": [
             2,
             3,
-            9
+            10
           ]
         },
         {
@@ -638,6 +638,10 @@ window.ARTICLES = [
       {
         "name": "기존 코인 12/5 저녁판 · 17:42 KST 비교 기준",
         "url": "https://rhytksa.github.io/dailymarket/crypto.html#2026-12-05~evening"
+      },
+      {
+        "name": "토큰포스트 · CME·Coinbase 기관 수급 및 BTC ETP 내 13F 보유자 자료",
+        "url": "https://www.tokenpost.kr/news/cryptocurrency/449755"
       }
     ],
     "publishedAt": "2026-12-05T14:09:54Z",
