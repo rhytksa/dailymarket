@@ -646,7 +646,8 @@ window.ARTICLES = [
         "url": "https://coreweave.com/why-coreweave"
       }
     ],
-    "publishedAt": "2026-12-04T22:32:52Z"
+    "publishedAt": "2026-12-04T22:32:52Z",
+    "updatedAt": "2026-12-05T03:42:09Z"
   },
   {
     "date": "2026-12-04",
