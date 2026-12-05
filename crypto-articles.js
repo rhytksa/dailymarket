@@ -490,7 +490,8 @@ window.ARTICLES = [
           ]
         }
       ],
-      "conclusion": "확인 가능한 최신 수급은 BTC·ETH ETF 순유출과 대규모 롱 청산, 전체 OI 감소입니다. 이를 기관·외국인 순매수 비율로 환산하지 않으며 다음 미국 거래일 ETF 흐름과 현물 수요 회복을 확인합니다."
+      "conclusion": "확인 가능한 최신 수급은 BTC·ETH ETF 순유출과 대규모 롱 청산, 전체 OI 감소입니다. 이를 기관·외국인 순매수 비율로 환산하지 않으며 다음 미국 거래일 ETF 흐름과 현물 수요 회복을 확인합니다.",
+      "publishedAt": "2026-12-05T14:09:54Z"
     },
     "securityExplainer": {
       "intro": "이번 야간에 새로운 양자 해킹 성공 증거가 확인된 것은 아닙니다. 시장이 반응한 보안 우려의 내용과 블록체인 개발팀의 대응 계획을 구분합니다.",
@@ -515,7 +516,8 @@ window.ARTICLES = [
             7
           ]
         }
-      ]
+      ],
+      "publishedAt": "2026-12-05T14:09:54Z"
     },
     "glossary": [
       {
@@ -637,7 +639,9 @@ window.ARTICLES = [
         "name": "기존 코인 12/5 저녁판 · 17:42 KST 비교 기준",
         "url": "https://rhytksa.github.io/dailymarket/crypto.html#2026-12-05~evening"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05T14:09:54Z",
+    "updatedAt": "2026-12-05T14:09:54Z"
   },
   {
     "date": "2026-12-05",
