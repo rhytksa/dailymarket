@@ -548,7 +548,8 @@ window.ARTICLES = [
           ]
         }
       ],
-      "conclusion": "기관 현물 ETF 유출, 거래소 입금, 순시장가 매도는 부담입니다. 추적 고래의 롱·매수 사례와 저점 반등도 있지만 전체 수급 전환으로 보기에는 부족합니다."
+      "conclusion": "기관 현물 ETF 유출, 거래소 입금, 순시장가 매도는 부담입니다. 추적 고래의 롱·매수 사례와 저점 반등도 있지만 전체 수급 전환으로 보기에는 부족합니다.",
+      "publishedAt": "2026-12-05T09:06:11Z"
     },
     "securityExplainer": {
       "intro": "아침·점심판의 암호 보안 기초 설명에 이어, 12/5 오후의 실제 대응 뉴스와 투자자가 확인해야 할 점을 정리합니다.",
@@ -575,7 +576,8 @@ window.ARTICLES = [
             11
           ]
         }
-      ]
+      ],
+      "publishedAt": "2026-12-05T09:06:11Z"
     },
     "glossary": [
       {
@@ -670,7 +672,9 @@ window.ARTICLES = [
         "name": "기존 코인 12/5 점심판 · 오후 전 가격·청산 분석",
         "url": "https://rhytksa.github.io/dailymarket/crypto.html#2026-12-05~lunch"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05T09:06:11Z",
+    "updatedAt": "2026-12-05T09:06:11Z"
   },
   {
     "date": "2026-12-05",
