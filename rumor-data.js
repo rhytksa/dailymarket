@@ -304,14 +304,14 @@ window.RUMOR_DATA = {
     {
       "id": "2026-12-05-openai-cryptography-claim",
       "market": "crypto",
-      "title": "OpenAI가 암호 안전성을 위협하는 특정 수학 결과를 얻었다는 SNS 주장",
-      "grade": "D",
-      "status": "추적 중",
+      "title": "OpenAI·Anthropic의 미공개 모델이 인터넷 암호 일부 수학적 취약점을 발견했다는 주장",
+      "grade": "B",
+      "status": "일부 확인(범위 제한)",
       "sourceAt": "2026-12-04T14:54:00-05:00",
       "firstSeenAt": "2026-12-05T03:43:07Z",
-      "updatedAt": "2026-12-05T14:09:54Z",
-      "claim": "미국 12/4 오후 SNS에 OpenAI의 특정 수학 연구 결과가 대다수 암호를 위협한다는 미확인 주장이 나왔습니다.",
-      "verification": "The Crypto Times는 OpenAI 연구자가 12/5 08:32 KST경 해당 결과 보유를 부인했다고 보도했습니다. SNS 원문과 회사 차원의 공식 성명은 직접 검증하지 못했습니다. 증명·공격 성공은 확인되지 않았습니다. 정부 공동성명과 별개 주장입니다.",
+      "updatedAt": "2026-12-05T23:14:35Z",
+      "claim": "OpenAI와 Anthropic 연구자가 공개 전 AI 모델을 시험하던 중 인터넷을 보호하는 일부 암호체계의 수학적 취약점을 각각 발견했다는 주장이 제기됐습니다.",
+      "verification": "2026-12-05 OpenAI·Anthropic 공동성명으로 일부 인터넷 암호의 수학적 취약점 발견 사실은 공식 확인됐습니다. 회사들은 취약점이 기존 수학에 내재한 것이며 NIST 양자내성 표준에는 영향을 주지 않고 대중에게 즉각적인 위협도 아니라고 밝혔습니다. 발견 방법과 정확한 시점은 공개하지 않았습니다. 비트코인·이더리움의 특정 서명이 깨졌거나 개인키가 해독됐다는 주장은 확인되지 않았습니다.",
       "related": [
         "BTC",
         "ETH",
@@ -319,11 +319,15 @@ window.RUMOR_DATA = {
       ],
       "ifTrue": "독립 검증과 실제 공격 비용 평가가 필요하며 서명 보안에 영향을 주는지 별도 확인해야 합니다.",
       "ifFalse": "해당 주장에 따른 공포는 완화될 수 있지만 다른 수급 위험은 남습니다.",
-      "next": "공식 회사·연구자 자료, 독립 수학 검증, 개발자 보안 대응.",
+      "next": "공식 기술 설명, 독립 암호학 검증, 실제 영향받는 알고리즘과 프로토콜, 양자내성 전환의 테스트·감사·적용 일정.",
       "sources": [
         {
-          "name": "The Crypto Times · BTC 가격 차트 11:06 KST 및 CoinGlass 청산 11:11 KST",
-          "url": "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/"
+          "name": "OpenAI·Anthropic 공동성명 · 2026-12-05",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "name": "The Block · 공동성명 및 거래소 대응 보도",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
         }
       ],
       "history": [
@@ -334,6 +338,10 @@ window.RUMOR_DATA = {
         {
           "at": "2026-12-05T14:09:54Z",
           "text": "야간 재검토: 새 독립 증명·공식 발표·실제 암호 해독 증거 확인 안 됨. 정부의 장기 보안 경고 및 각 체인의 PQC 로드맵과 미확인 SNS 주장은 별도 분류 유지."
+        },
+        {
+          "at": "2026-12-05T23:14:35Z",
+          "text": "12/6 아침 재검증: OpenAI·Anthropic 공동성명으로 일부 기존 인터넷 암호의 수학적 취약점 발견은 공식 확인. NIST PQC 표준 영향 및 즉각적 대중 위협은 부인. 비트코인·이더리움 개인키 해독이나 서명 위조 성공은 확인되지 않음."
         }
       ],
       "priceTrack": []
@@ -528,6 +536,20 @@ window.RUMOR_DATA = {
       "next": "다음 미국 거래일 ETF 흐름, 현물 매수 회복, OI·청산 안정, 프로젝트의 PQC 테스트·감사·메인넷 적용.",
       "note": "Blockmetric 22:42 KST, 국내 원화 자료 20:54 KST, 미국 ETF 12/4 거래일을 구분. 강제청산은 포지션 명목 규모이며 실현 손실액이 아님. 루머와 정부 경고를 혼동하지 않음.",
       "publishedAt": "2026-12-05T14:09:54Z"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "morning",
+      "market": "crypto",
+      "rumorIds": [
+        "2026-12-05-openai-cryptography-claim"
+      ],
+      "facts": "BTC·ETH 07:45 KST: $43,436(-9.0%/24h, -26.5%/7d), $1,334(-10.7%/24h). 공포지수 9/100, 69개 비스테이블코인 중 13개 상승. 알트코인 06:19 KST 당일 변화: SOL +0.65%, XRP +1.29%, DOGE -6.27%, NEAR -5.72%. 미국 BTC·ETH 현물 ETF 12/4 각각 -$535.7M·-$70.0M. 미국 지수 최신 거래일 12/4: S&P -1.5%, Nasdaq -2.4%.",
+      "rumors": "OpenAI·Anthropic 공동성명으로 일부 인터넷 암호의 수학적 취약점 발견은 공식 확인. 다만 기존 수학의 취약점이며 NIST 양자내성 표준에 영향이 없고 대중에게 즉각적 위협이 아니라고 발표. 비트코인·이더리움 서명 해독·개인키 탈취 성공은 확인되지 않음.",
+      "verdict": "BTC·ETH의 급락 뒤 부분 반등은 확인되지만 극단적 공포, ETF 순유출, 롱 청산이 남아 추세 전환으로 판단하지 않음. Binance·River의 콜드월렛 이전은 보안 목적 수탁 조치로 매도 수급과 구분. 신규 관심 코인 추천 없이 BTC·ETH·SOL·XRP·HYPE 조건부 관찰.",
+      "next": "다음 미국 거래일 ETF 유출 둔화, 현물 거래량·매수 우위, 선물 OI·청산 안정, PQC 공식 제안·테스트·감사·메인넷 적용, BTC 담보대출 후속 공시.",
+      "note": "BTC·ETH 07:45 KST rolling 24h, 알트코인 06:19 KST 제공처 당일 변화율을 구분. 미국 ETF·지수는 12/4 금요일 마지막 거래일이며 주말 휴장. UTC 12/5 23:00 시점의 한국 게시 날짜 12/6을 사용. 청산액은 명목 포지션 규모이며 실현 손실액이 아님.",
+      "publishedAt": "2026-12-05T23:14:35Z"
     }
   ]
 };
