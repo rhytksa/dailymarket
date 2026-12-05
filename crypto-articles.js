@@ -350,7 +350,8 @@ window.ARTICLES = [
           ]
         }
       ],
-      "conclusion": "거래소 총입금과 롱 청산 증가가 하락 압력의 단서입니다. 순유입·실제 매도·ETF 확정 자료는 추가 확인이 필요합니다."
+      "conclusion": "거래소 총입금과 롱 청산 증가가 하락 압력의 단서입니다. 순유입·실제 매도·ETF 확정 자료는 추가 확인이 필요합니다.",
+      "publishedAt": "2026-12-05T03:43:07Z"
     },
     "securityExplainer": {
       "intro": "아침판의 보안 심층 학습을 이어서 읽는 보완 설명입니다.",
@@ -379,7 +380,8 @@ window.ARTICLES = [
             10
           ]
         }
-      ]
+      ],
+      "publishedAt": "2026-12-05T03:43:07Z"
     },
     "glossary": [
       {
@@ -478,7 +480,8 @@ window.ARTICLES = [
         "name": "CoinGaja · 12/5 09:00 KST 국내외 가격 차이",
         "url": "https://coingaja.com/en/briefing/37"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05T03:43:07Z"
   },
   {
     "date": "2026-12-05",
