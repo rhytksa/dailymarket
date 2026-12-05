@@ -673,7 +673,8 @@ window.ARTICLES = [
         "name": "The Crypto Times · ETH 청산·ETF 유출 및 USDT 순위",
         "url": "https://www.cryptotimes.io/2026/12/06/tethers-usdt-market-cap-tops-ethereums-as-eth-slides-14-in-24-hours/"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05T23:14:35Z"
   },
   {
     "date": "2026-12-05",
