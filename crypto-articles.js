@@ -1,6 +1,197 @@
 window.ARTICLES = [
   {
     "date": "2026-12-07",
+    "slot": "night",
+    "slotLabel": "야간",
+    "executionId": "crypto_night-2026-12-07",
+    "scheduledAt": "2026-12-07T23:00:00+09:00",
+    "executedAt": "2026-12-07T23:00:05+09:00",
+    "publishedAt": "2026-12-07T14:00:51.429Z",
+    "title": "코인 야간: BTC 4만6천달러대로 반등폭 축소, 미국 개장·연준 대기",
+    "subtitle": "12월 7일 월요일 야간판 · 23:00 KST 기준 확인 자료",
+    "status": "23:00 실시간 체결 미확보. 미국 현지 12/7 09:00 EST 정규장 개장 전, 23:30 KST 개장 예정.",
+    "asof": "Fortune 22:15 KST BTC·ETH, RadarFlow 21:34 KST 알트코인·수급; 업비트 BTC 19:49:14 KST 제3자 집계. 한국 지수 15:30 종가.",
+    "change": "저녁판 업비트 BTC 65,447,000원(17:10) → 64,779,000원(19:49:14), 약 -1.02%. ETH·SOL·XRP의 동일 거래소 야간 가격은 미확보. 달러 시세와 원화 시세를 직접 비교하지 않음.",
+    "tags": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "XRP",
+      "미국 개장 전",
+      "연준",
+      "보안"
+    ],
+    "metrics": [
+      [
+        "BTC · 22:15 KST",
+        "$46,478.06",
+        0.01
+      ],
+      [
+        "ETH · 22:15 KST",
+        "$1,456.20",
+        2.07
+      ],
+      [
+        "SOL · 21:34 KST",
+        "$61.88",
+        2.15
+      ],
+      [
+        "XRP · 21:34 KST",
+        "$0.7938",
+        3.85
+      ]
+    ],
+    "summary": "저녁 이후 BTC 반등폭이 줄었습니다. Fortune의 BTC·ETH 등락률은 전일 같은 시각 대비, RadarFlow의 SOL·XRP는 CET 자정 대비로 서로 기준이 다릅니다. 미국 개장 전이므로 신규 ETF 확정 수급은 미발표입니다.",
+    "sections": [
+      {
+        "title": "저녁 이후 가격 변화",
+        "paragraphs": [
+          "업비트 BTC 19:49:14 기록은 64,779,000원으로 저녁판 17:10 대비 약 1.02% 낮습니다. 서로 다른 제3자 집계의 관측값 비교이며 23시 체결가는 아닙니다.",
+          "Fortune 22:15 BTC $46,478.06(+0.01%), ETH $1,456.20(+2.07%)는 전일 같은 시각 대비입니다. 21:34 RadarFlow BTC $47,091, ETH $1,465와 비교하면 각각 약 1.30%, 0.60% 낮지만 제공처가 다릅니다."
+        ],
+        "refs": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "title": "알트코인과 수급 차별화",
+        "paragraphs": [
+          "RadarFlow 21:34 KST 기준 SOL $61.88(+2.15%), XRP $0.7938(+3.85%), DOGE $0.04954(+2.23%), NEAR $2.794(-3.42%). CET 자정 대비입니다. NEAR의 독자적 악재는 확인되지 않았습니다.",
+          "같은 집계에서 BTC 숏 청산 $72.8M, 롱 청산 $42.2M, ETH 공격적 주문 흐름은 -$119.6M으로 나타났습니다. 숏 청산은 반등을 증폭할 수 있으나 이후 하락의 단일 원인으로 단정할 수 없습니다."
+        ],
+        "refs": [
+          3
+        ]
+      },
+      {
+        "title": "보안 뉴스와 연준",
+        "paragraphs": [
+          "암호 보안 우려 이후 대응책이 발표되면서 반발 매수가 나타났지만 실제 네트워크 침해 여부와 장기 보안 개선은 별개입니다. 연준 결정 전 금리 기대 변화가 위험자산 변동성을 확대할 수 있습니다.",
+          "업비트 SAPIEN BTC·USDT 거래지원은 18:30 예정으로 보도됐습니다. 실제 거래 개시와 가격은 미확인입니다."
+        ],
+        "refs": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "title": "한국 증시와 미국 개장",
+        "paragraphs": [
+          "기존 저녁판의 한국 종가 코스피 5,223.94(-0.34%), 코스닥 707.27(-0.58%). 반도체 매도 압력과 AI 투자 회수 우려가 거론됐으나 코인 가격과 직접 인과는 확인되지 않습니다.",
+          "미국 현지 12/7 정규장은 23:30 KST 개장 예정입니다. 미국 지수 당일 종가와 ETF 확정 수급, 야간 환율 및 금리의 동일 시각 자료는 미확보입니다."
+        ],
+        "refs": [
+          5,
+          9,
+          10
+        ]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "숏 청산",
+        "definition": "가격 상승으로 하락에 베팅한 레버리지 포지션이 강제로 종료되는 현상입니다."
+      },
+      {
+        "term": "기준 시각",
+        "definition": "등락률 계산의 출발점입니다. CET 자정과 전일 동일 시각은 서로 다릅니다."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Fortune BTC 22:15 KST",
+        "url": "https://fortune.com/article/price-of-bitcoin-12-07-2026/"
+      },
+      {
+        "name": "Fortune ETH 22:15 KST",
+        "url": "https://fortune.com/article/price-of-ethereum-12-07-2026/"
+      },
+      {
+        "name": "RadarFlow 21:34 KST 스냅샷",
+        "url": "https://radar-flow.app/today"
+      },
+      {
+        "name": "밤시세 업비트 BTC 19:49:14",
+        "url": "https://bamsise.co.kr/coin/upbit/KRW-BTC"
+      },
+      {
+        "name": "기존 저녁판",
+        "url": "https://rhytksa.github.io/dailymarket/crypto.html#2026-12-07~evening"
+      },
+      {
+        "name": "CryptoTicker 보안 및 연준",
+        "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+      },
+      {
+        "name": "주간 경제 일정",
+        "url": "https://www.kriptofoni.com/en/december-7-13-2026-crypto-economic-calendar/"
+      },
+      {
+        "name": "SAPIEN 거래지원 보도",
+        "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495190"
+      },
+      {
+        "name": "연합뉴스 한국 종가",
+        "url": "https://www.yna.co.kr/view/AKR20261207119300008"
+      },
+      {
+        "name": "NYSE 거래시간",
+        "url": "https://www.nyse.com/markets/hours-calendars"
+      }
+    ],
+    "outlook": {
+      "horizon": "미국 개장 이후 및 연준 결정 전후",
+      "stance": "조건부 관찰, 추격 매수 근거 부족. AI는 금융투자 자문업자가 아닙니다.",
+      "items": [
+        {
+          "name": "BTC",
+          "market": "가상자산",
+          "view": "관찰",
+          "reason": "반등 이후 가격 유지 및 숏 청산 효과 검증",
+          "trigger": "현물 거래량과 ETF 확정 수급",
+          "risk": "보안 우려 재확산 및 반등 반납",
+          "refs": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "name": "ETH",
+          "market": "가상자산",
+          "view": "관찰",
+          "reason": "전일 대비 상승에도 공격적 매도 흐름 확인",
+          "trigger": "현물 수급 개선과 BTC 대비 상대강도",
+          "risk": "담보 청산 및 위험회피",
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "name": "SOL",
+          "market": "가상자산",
+          "view": "관찰",
+          "reason": "21:34 기준 상승",
+          "trigger": "네트워크 이용 및 거래량 검증",
+          "risk": "높은 변동성과 유동성 축소",
+          "refs": [
+            3
+          ]
+        }
+      ]
+    },
+    "editorNote": "23시 실시간 시세 미확보. 동적 출처는 이후 변경될 수 있습니다. 투자 권유가 아닙니다."
+  },
+  {
+    "date": "2026-12-07",
     "slot": "evening",
     "slotLabel": "저녁",
     "title": "코인 저녁: BTC 6,544만원·ETH 203만원대, 보안 공포 뒤 반등…ETF·미국장 검증은 아직",
