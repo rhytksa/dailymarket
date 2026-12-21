@@ -74,7 +74,7 @@ const chart=c=>{if(c.type==='line')return lineChart(c);const max=Math.max(1,...c
 const metricCards=m=>'<div class="metrics section-metrics">'+m.map(([n,p,v])=>'<div class="metric"><small>'+esc(n)+'</small><strong>'+esc(p)+'</strong><span class="'+cls(v)+'">'+(v>0?'▲':v<0?'▼':'–')+' '+pct(v)+'</span></div>').join('')+'</div>';
 const table=t=>'<div class="table-wrap"><table><thead><tr>'+t.headers.map((x,i)=>'<th scope="col" class="'+((t.percentColumns||[]).includes(i)?'num':'')+'">'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(row=>'<tr>'+row.map((x,i)=>(t.percentColumns||[]).includes(i)?'<td class="num '+cls(x)+'">'+pct(x)+'</td>':'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 const flow=f=>'<div class="panel flow">'+f.map((s,i)=>(i?'<div class="arrow" aria-hidden="true">↓</div>':'')+'<div class="step">'+esc(s)+'</div>').join('')+'</div>';
-const glossary=g=>g.map(x=>'<div class="term"><strong>'+esc(x.term)+'</strong><p style="margin:6px 0 0">'+esc(x.definition)+'</p></div>').join('');
+const glossary=g=>(Array.isArray(g)?g:[]).map(x=>'<div class="term"><strong>'+esc(x.term)+'</strong><p style="margin:6px 0 0">'+esc(x.definition)+'</p></div>').join('');
 const ref=(a,i)=>a.sources[i-1]?'['+i+']':'';
 const entriesOf=date=>articles.filter(a=>a.date===date);
 const findEntry=(date,slot)=>articles.find(a=>a.date===date&&a.slot===slot);
