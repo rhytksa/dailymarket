@@ -5940,7 +5940,7 @@ window.ARTICLES = [
       }
     ],
     "publishedAt": "2026-12-04T08:26:12Z"
-  }
+  },
 {
   "date": "2026-12-22",
   "slot": "preopen",
