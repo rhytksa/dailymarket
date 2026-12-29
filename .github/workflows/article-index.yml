@@ -1,0 +1,40 @@
+name: Validate and index daily articles
+on:
+  push:
+    branches: [main]
+    paths: ['data/**', 'articles.js', 'global-articles.js', 'crypto-articles.js', 'scripts/build_article_index.py', '.github/workflows/article-index.yml']
+  pull_request:
+    paths: ['data/**', 'articles.js', 'global-articles.js', 'crypto-articles.js', 'scripts/build_article_index.py', '.github/workflows/article-index.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: article-index-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Generate and validate
+        run: python3 scripts/build_article_index.py --sync-legacy
+      - name: Test deterministic output
+        run: |
+          git add data
+          python3 scripts/build_article_index.py --sync-legacy
+          git diff --exit-code -- data
+      - name: Publish generated data and indexes
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --cached --quiet -- data; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: synchronize daily article indexes'
+          git push origin HEAD:main
+          # A bot push does not automatically trigger branch-based Pages builds.
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

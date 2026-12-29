@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "legacyBridge": true,
+  "days": [
+    {
+      "date": "2026-12-29",
+      "path": "2026-12-29.json",
+      "count": 1,
+      "sha256": "7c6b5d27d46baa0ea65b861dabf29d7f0b59ed6a35f4481551b541de53180e1c",
+      "entries": [
+        {
+          "date": "2026-12-29",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/29 미국장 마감: S&P500 7,418.97(-0.16%)·나스닥 -0.38%, 쿠바·AI 칩 규제 경계",
+          "publishedAt": "2026-12-29T07:50:05+09:00",
+          "contentHash": "ae959a2b47cb78dcc52c77ea0f9d60e245062a5947a5a58236e9a54dc3035419"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "path": "2026-12-28.json",
+      "count": 1,
+      "sha256": "c2f287733635df617fcf0a21c9ed52cb2629335e8cebae0cc799a951eb1e1839",
+      "entries": [
+        {
+          "date": "2026-12-28",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "12/28 미국장 개장 전망: 나스닥100 선물 약 -0.96%, AI 반도체 규제·쿠바 지정학 우려",
+          "publishedAt": "2026-12-28T21:30:05+09:00",
+          "contentHash": "e803fd52c712967cf514611703a5fcec57cf9f3bf5bab6640b06978ecac886f3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "path": "2026-12-25.json",
+      "count": 1,
+      "sha256": "60b6a45db249e482a80df2bc8ca7e3f916c035b39332587b7d17d2e71d3bdb9d",
+      "entries": [
+        {
+          "date": "2026-12-25",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/25 미국장 마감: 크리스마스 이브 조기 폐장, S&P500 7,430.93·주간 +1.8%",
+          "publishedAt": "2026-12-25T07:50:05+09:00",
+          "contentHash": "7bf7200e00104e2c1541417cdfd6cc7c3f024be152e0b25d715a03b365ed2d4f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "path": "2026-12-24.json",
+      "count": 1,
+      "sha256": "359e3e446034a0b25d0bbfc3c57d385cb92ffc0996e07a9d51bc62d799ef7df4",
+      "entries": [
+        {
+          "date": "2026-12-24",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "12/24 미국장 개장 전망: 미·중 무역휴전 연장에 선물 상승, 크리스마스 이브 조기 폐장",
+          "publishedAt": "2026-12-24T21:30:04+09:00",
+          "contentHash": "fe6c5442e81bed3b3dc92def61a6f24be3f8d0c1bd58f7e3481b72081113e543"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "path": "2026-12-23.json",
+      "count": 2,
+      "sha256": "5fe0578c6fd11a8ac4a6868f3b942d9a688b2ba0d768f49479afe63eaeaeb6ac",
+      "entries": [
+        {
+          "date": "2026-12-23",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "12/23 미국장 개장 전망: PCE 발표 대기·선물 보합, 반도체 수출규제와 AI 투자 우려 지속",
+          "publishedAt": "2026-12-23T21:30:04+09:00",
+          "contentHash": "c8e51bb13311e9dd47cc1711c2b8dfdfbdb9b3c7957984a3555a282479bb2643"
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/23 미국장 마감: S&P 7,318.07·나스닥 24,745.98, 반도체 규제 충격에 하락",
+          "publishedAt": "2026-12-23T07:50:03+09:00",
+          "contentHash": "8aa7dafd5da2a2fd1ba6c2ae8fa29e95bdda5b496b44981a4e80309dfb6e357d"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "path": "2026-12-22.json",
+      "count": 2,
+      "sha256": "a6ad83ff6cfb8d4d4b25cf91d535d2ab9725500051b073fb238438a961addcc7",
+      "entries": [
+        {
+          "date": "2026-12-22",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/22 미국장 마감: S&P 7,349.16·나스닥 25,017.28, 4거래일 연속 상승",
+          "publishedAt": "2026-12-22T07:50:05+09:00",
+          "contentHash": "10243df1141d409044889e3a6ba0c94454cfb88ed38b21fe39346aec559edcf9"
+        },
+        {
+          "date": "2026-12-22",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "12/22 미국장 개장 전망: 중국 반도체 수출규제에 나스닥 선물 -1%, AI주 조정 경계",
+          "publishedAt": "2026-12-22T21:30:05+09:00",
+          "contentHash": "eb98a83aa3c278723149e5fa78ad6f6a60615e31ba7744411526b2ea9ce35603"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "path": "2026-12-19.json",
+      "count": 1,
+      "sha256": "287b5bf713eec2a80ca8e80a870f63602eb66a037997f3b2fe1dce93b7994806",
+      "entries": [
+        {
+          "date": "2026-12-19",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/19 미국장 마감: S&P +1.46%·나스닥 +1.92%·다우 +1.23%, 마이크론 -6.2%에도 상승",
+          "publishedAt": "2026-12-19T07:50:03+09:00",
+          "contentHash": "cb4d6d141619644394ed948c3bb4959d92a47962c927e241d19a171dea951608"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "path": "2026-12-18.json",
+      "count": 1,
+      "sha256": "f72d3ccf9b3f87072cd89dd05392431cd2d82454684414c39b3dade7c1a31629",
+      "entries": [
+        {
+          "date": "2026-12-18",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "12/18 미국장 전: 전일 나스닥 +4.14% 뒤 선물 조정·마이크론 -5.4%, 일본은행 1.50%",
+          "publishedAt": "2026-12-18T21:30:05+09:00",
+          "contentHash": "742739fa4ac05a890dc7ca98d0b5ab49d4f85f013cce22ee8405c6e19e528f9b"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "path": "2026-12-17.json",
+      "count": 1,
+      "sha256": "9e565b4402cd26b5c0de023b82c166f7d3462c9cfa8d3308a30e8af6e4a17887",
+      "entries": [
+        {
+          "date": "2026-12-17",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/17 미국장 마감: S&P +1.17%·나스닥 +1.48%·다우 +0.43%, 마이크론 급등과 금리 경계",
+          "publishedAt": "2026-12-17T07:50:05+09:00",
+          "contentHash": "4ee8d58daebb2c5a7b9e3b2a7c179f1757d8fce52a7d7b59a54c8e2e90bb98ba"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "path": "2026-12-16.json",
+      "count": 2,
+      "sha256": "1399a1195214d4a1cf1e0cd4d8df6fa7855387ea60066b5c13754d10a47e4350",
+      "entries": [
+        {
+          "date": "2026-12-16",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "12/16 미국 개장 전: 나스닥100 선물 +0.96%·S&P +0.55%, 반도체 반등과 인플레이션 경계",
+          "publishedAt": "2026-12-16T21:30:05+09:00",
+          "contentHash": "a5e4e10d7f465ef17dd54f4f3d21fefd78c4afbc7fc98ccce0cb65de48292511"
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "close",
+          "slotLabel": "미국장 마감",
+          "title": "12/16 미국장 마감: S&P -1.30%·나스닥 -0.87%·다우 -1.62%, 오라클만 급등",
+          "publishedAt": "2026-12-16T07:50:04+09:00",
+          "contentHash": "7acb71594666a2b57b718e7ecf740894e7dfca8e18041529977281524ea842ba"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "path": "2026-12-15.json",
+      "count": 1,
+      "sha256": "255282c5063c6f435aa26556bc5f3e00b7df82973eda705f5b53b7e68bc8a7ef",
+      "entries": [
+        {
+          "date": "2026-12-15",
+          "slot": "close",
+          "slotLabel": "미국장 마감",
+          "title": "12/15 미국장 마감: S&P -1.15%·나스닥 -1.18%·다우 -1.01%, AI 투자 경계 재확산",
+          "publishedAt": "2026-12-15T07:50:05+09:00",
+          "contentHash": "033b704cc6e56b71d746628442f225347597ea857fe0d781e92f0e53acf9b582"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "path": "2026-12-12.json",
+      "count": 1,
+      "sha256": "f0d86dba0b71f8965f0a9904b22ca96f8797e70149ed02a06bb90cd5988b634f",
+      "entries": [
+        {
+          "date": "2026-12-12",
+          "slot": "close",
+          "slotLabel": "미국장 마감",
+          "title": "12/12 미국장 마감: 나스닥 +1.09%·S&P +0.28%, 다우 -0.31% — AI 반등과 금리 불안의 동거",
+          "publishedAt": "2026-12-12T07:50:04+09:00",
+          "contentHash": "4f331e4a1c0782447cbc7c36f5cf69743cde31526d58f27073a76dcacfc010ea"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "path": "2026-12-11.json",
+      "count": 2,
+      "sha256": "794ab0e6346fadd26778877221013b549523401a5fc4e4ddcc4d8771a717e011",
+      "entries": [
+        {
+          "date": "2026-12-11",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "미국 12/11 개장 전: 다우 선물 -0.42%·S&P -0.43%·나스닥100 -0.48%, AI 금융 우려 지속",
+          "publishedAt": "2026-12-11T21:30:00+09:00",
+          "contentHash": "82fa1553b2d2cfb166ba1e54b45161d22befe7b13ff4501a9b16571d203f4f33"
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "미국 12/10 마감: 다우 -3.13%·S&P -2.91%·나스닥 -3.03%, AI 자금조달·긴축 우려 동반 급락",
+          "publishedAt": "2026-12-11T07:50:05+09:00",
+          "contentHash": "8fda8fe82ada7226326cad12e130c28c80d3e73897abaad64407fc28e2f1034f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "path": "2026-12-10.json",
+      "count": 2,
+      "sha256": "8ef42f6b2970269e1575f499a5af3c4dc263e3d49534c880d2e75b1b53c0e442",
+      "entries": [
+        {
+          "date": "2026-12-10",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "미국 12/10 개장 전: 다우 선물 -0.87%·나스닥100 -0.90%, CPI 앞두고 AI 자금조달 우려",
+          "publishedAt": "2026-12-10T21:30:05+09:00",
+          "contentHash": "3e51671e2da577d81f5dd9b93bb266a7cf7de69cacddecba778254eaff4c0d2e"
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "미국 12/9 마감: S&P 7,258.07(+0.01%)·나스닥 +0.16%, FOMC 0.25%p 인상에도 장중 낙폭 회복",
+          "publishedAt": "2026-12-10T07:50:04+09:00",
+          "contentHash": "8295e16bd70957e31ed6abcab028d31464391f8e30b4afcde6ed51de11c6ced3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "path": "2026-12-09.json",
+      "count": 2,
+      "sha256": "6c4eedd7e1e8eb20aa97733e4806a0cfa8452c5737e395c5fa342e993a7d1265",
+      "entries": [
+        {
+          "date": "2026-12-09",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "미국 개장 전 선물 약세: 나스닥100 -0.98%…FOMC·엔비디아 공시 주시",
+          "publishedAt": "2026-12-09T21:30:05+09:00",
+          "contentHash": "519a0ec75d7a2ef5d883b4ff2dd1787c225435b1218d69e67d29a1887523aba6"
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "close",
+          "slotLabel": "미국장 마감",
+          "title": "미국 12/8 마감: S&P 500 +0.48%·나스닥 +0.84%·다우 +0.63%…소프트웨어 반등, 엔비디아 약세",
+          "publishedAt": "2026-12-09T11:59:21+09:00",
+          "contentHash": "d177d8b042aaabcb9b2afcb3ce57c90bf44b2fe832c0a2b762343f5dee280bb6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "path": "2026-12-08.json",
+      "count": 3,
+      "sha256": "239ca4af8000f49e16aeb3032630f8fcc5e7c0f9973552368f291446bbf55026",
+      "entries": [
+        {
+          "date": "2026-12-08",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "미국 개장 전 선물 반등…엔비디아·AMD 회복 시도와 FOMC 경계",
+          "publishedAt": "2026-12-08T21:30:05+09:00",
+          "contentHash": "4b659779e5bf8271b136220cca78c969b1a419242a92ab1a5bf461db8bf5ff48"
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "close",
+          "slotLabel": "마감 분석",
+          "title": "테슬라·엔비디아 급락에 나스닥 -1.49%…AI 불확실성 속 3대 지수 동반 하락",
+          "publishedAt": "2026-12-08T07:30:02+09:00",
+          "contentHash": "bedaf8952be533de915a0927fd5e9ceba0c76088e3c5ef951b45c7e09242ab6c"
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "midday",
+          "slotLabel": "장중 분석",
+          "title": "테슬라 급락·AI 반도체 매도에 나스닥 약세…다우는 상대적으로 견조",
+          "publishedAt": "2026-12-07T15:30:05Z",
+          "contentHash": "b1d5f8cb2492101e34441d568be460205062656fe530e01d79491557298ae025"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "path": "2026-12-07.json",
+      "count": 1,
+      "sha256": "20b6646d3842bd4c5ee1427063e22285470d5bbdb93184cfe28442abd411dd1d",
+      "entries": [
+        {
+          "date": "2026-12-07",
+          "slot": "preopen",
+          "slotLabel": "개장 전망",
+          "title": "다우 선물 반등, 나스닥은 약세…AI 공시 위험과 FOMC 앞둔 차별화",
+          "publishedAt": "2026-12-07T12:30:55.958Z",
+          "contentHash": "27035270e79e80a5da7fb2a95e4a741d2ff0fcfcecf834820b542d9563cd55c7"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "path": "2026-12-05.json",
+      "count": 1,
+      "sha256": "8cdace2b16ae4e373784031a35faec483c4019db240e74e3e029eca4dc4608cd",
+      "entries": [
+        {
+          "date": "2026-12-05",
+          "slot": "close",
+          "slotLabel": "마감 분석",
+          "title": "고용 부진에 금리 하락했는데 나스닥은 2.37% 급락…AI 수익성과 회계 신뢰의 충격",
+          "publishedAt": "2026-12-04T22:32:52Z",
+          "updatedAt": "2026-12-05T03:42:09Z",
+          "contentHash": "c260aba4c0ba9bef0f5628b4910c2a5067681b8b0f1f7c797280a0979bf271c1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "path": "2026-12-04.json",
+      "count": 1,
+      "sha256": "29c3c2169059b38fc5aaccb45830a7d92e18546a0d2404d2898910dbf5e86a11",
+      "entries": [
+        {
+          "date": "2026-12-04",
+          "slot": "close",
+          "slotLabel": "마감 분석",
+          "title": "엔비디아 약세에도 AMD·마이크론 강세: 미국 반도체주가 엇갈린 이유",
+          "publishedAt": "2026-12-04T08:26:12Z",
+          "contentHash": "05ff14a5d9fb8f23d957a9dc74b296d14ea446f1ff128d31ab83a9878db0e204"
+        }
+      ]
+    }
+  ]
+}

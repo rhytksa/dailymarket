@@ -34,14 +34,9 @@ return notices;
 }
 function formatTime(){return new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(new Date());}
 async function load(m){
-const u=new URL(m.file,location.href);u.searchParams.set('_check',String(Date.now()));
-const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),12000);
-try{const res=await fetch(u.href,{cache:'no-store',signal:controller.signal});if(!res.ok)throw Error('HTTP '+res.status);
-const raw=await res.text();if(!/^\s*window\.ARTICLES\s*=/.test(raw))throw Error('Unexpected article format');
-const data=JSON.parse(raw.replace(/^\s*window\.ARTICLES\s*=\s*/,'').replace(/;\s*$/,''));
-if(!Array.isArray(data)||!data.length)throw Error('Missing articles');
-const list=entries(data);if(!list.length)throw Error('No valid articles');return list;
-}finally{clearTimeout(timer);}
+ const list=entries(await window.MARKET_DATA.load(m.id,{summary:true}));
+ if(!list.length)throw Error('No valid articles');
+ return list;
 }
 function check(manual=false){
 if(pending)return pending;if(!manual&&Date.now()-lastStart<15000)return Promise.resolve(null);

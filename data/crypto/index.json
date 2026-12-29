@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "legacyBridge": true,
+  "days": [
+    {
+      "date": "2026-12-29",
+      "path": "2026-12-29.json",
+      "count": 1,
+      "sha256": "b950d32c56166edc2da05350194fd6f1da802b7cbccb300ab038bdcb11be8b28",
+      "entries": [
+        {
+          "date": "2026-12-29",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/29 코인 아침: BTC 약 $48,587·ETH $1,549, 5만 달러 재돌파 실패와 위험회피",
+          "publishedAt": "2026-12-29T07:50:05+09:00",
+          "contentHash": "5683a3bfcfb579eddc0982c4fbbca7c0efab16d4ff59afcd8c2ad9be20ceafe1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "path": "2026-12-28.json",
+      "count": 1,
+      "sha256": "dd5b256e1e4087a1e65e35fb7d6e7117924465b538f8235c17429af6f41c0f3c",
+      "entries": [
+        {
+          "date": "2026-12-28",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "12/28 코인 야간: BTC 4.8만 달러대·ETH 1,535달러 안팎, 연말 반등 되돌림",
+          "publishedAt": "2026-12-28T21:30:05+09:00",
+          "contentHash": "bc47d51f340c55b309c880e7a6f266b8bcd59e87d822a41c598b293ab54db21b"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "path": "2026-12-27.json",
+      "count": 1,
+      "sha256": "bef4ae6520c164179f6b82d2cafc8f7c5b69bf674076db21af3574336e992e07",
+      "entries": [
+        {
+          "date": "2026-12-27",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/27 코인 저녁: BTC $49,354·ETH $1,583, 5만 달러 회복은 아직 미확인",
+          "publishedAt": "2026-12-27T17:00:33+09:00",
+          "contentHash": "328ebd5b1b31a25c465efb9d19992ae80c90a3c9c85f58d7574d7ca68a633efa"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "path": "2026-12-25.json",
+      "count": 1,
+      "sha256": "2d4986ee7ec328f5c3136eeb1d0bac1c266ab4a9db5986e3f03983d753d75f8a",
+      "entries": [
+        {
+          "date": "2026-12-25",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/25 코인 아침: 비트코인 4.8만 달러대, 크리스마스 옵션 만기·얇은 유동성 주의",
+          "publishedAt": "2026-12-25T07:50:05+09:00",
+          "contentHash": "eb71dd07b1461ea39066915d0799173bab21a17d2c1d91bebceb06770c77fe14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "path": "2026-12-24.json",
+      "count": 2,
+      "sha256": "75d38d061cbc2aed0ae5990e983c939dc80f35237ce061804fd1ab51640139c8",
+      "entries": [
+        {
+          "date": "2026-12-24",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "12/24 코인 야간: BTC 4.8만 달러대 회복 보도에도 ETF 유출·크리스마스 옵션 만기 경계",
+          "publishedAt": "2026-12-24T21:30:04+09:00",
+          "contentHash": "2d2163291535f8a71720f8b6a1b3b1f0a4494db5f86a3e4a87d11dd3f89e7a53"
+        },
+        {
+          "date": "2026-12-24",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/24 코인 저녁: BTC 오전 $47,014, ETH $1,525 — PCE·ETF 유출·옵션 만기 경계",
+          "publishedAt": "2026-12-24T17:00:05+09:00",
+          "contentHash": "7eaca345aaec2ea0eb4af3d7874a4741a01c6e4d71d4c13900d58e0910503cef"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "path": "2026-12-23.json",
+      "count": 3,
+      "sha256": "ca7549d8e9597c4ed263578b9cf80a4d3eb81df8b915856debce103e814789dc",
+      "entries": [
+        {
+          "date": "2026-12-23",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "12/23 코인 야간: BTC 4만7천달러대 조정, 롱 청산·PCE·크리스마스 옵션 만기 경계",
+          "publishedAt": "2026-12-23T21:30:04+09:00",
+          "contentHash": "0b19eda3503bbb72c7e9dafcddff2d12d2414811df3d6142ff0a7ac2dbabd5fc"
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/23 코인 저녁: BTC $47,406·ETH $1,527 반등, 17시 실시간 호가 미확인",
+          "publishedAt": "2026-12-23T17:05:13+09:00",
+          "contentHash": "4bb0d2f28ca06840cd61505fea381717b56b7e386ce3134241b73eb211bdf982"
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/23 코인 아침: 비트코인 $47,580 반등 보도, 극단적 공포와 ETF 수급은 여전",
+          "publishedAt": "2026-12-23T07:50:03+09:00",
+          "contentHash": "50032f332a2c91fcacf74826c2f9e33ec2bbdee27d22e3fc5ccfd7eb5e0fbd34"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "path": "2026-12-22.json",
+      "count": 3,
+      "sha256": "cec167d21eaa51a700bbf3bbd3c1d5a949120492d581920d682559fcbc537b95",
+      "entries": [
+        {
+          "date": "2026-12-22",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/22 코인 저녁: BTC 4만4천달러대·ETH 1,480달러대, ETF 흐름 엇갈림",
+          "publishedAt": "2026-12-22T17:00:01+09:00",
+          "contentHash": "6796a0a8949801aba9435f18d45eb6a91368599594e8a7d45f945b861513ccce"
+        },
+        {
+          "date": "2026-12-22",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/22 코인 아침: BTC $45,868·ETH $1,519 마지막 검증치, 주식 반등과 코인 약세 분리",
+          "publishedAt": "2026-12-22T07:50:05+09:00",
+          "contentHash": "247c96ae73ed67748d56641dd15c5c379c95ead42fbbbd58a7e01a119bc79b26"
+        },
+        {
+          "date": "2026-12-22",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "12/22 코인 야간: BTC 4만5천달러대 횡보, ETF 주간 9억달러 유출·극단적 공포 지속",
+          "publishedAt": "2026-12-22T21:30:05+09:00",
+          "contentHash": "623917e78b0769e3d21e21e64d642fab067dfbf443874cea9011fc418f918742"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "path": "2026-12-20.json",
+      "count": 1,
+      "sha256": "0bcc9a7112d9e7b467907c7efc31ad09e569233fa56fdcdc55be66c866c91436",
+      "entries": [
+        {
+          "date": "2026-12-20",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/20 코인 아침: 주말 BTC·ETH 반등, ETF 주간 유출과 07:50 실시간 시세 미확인",
+          "publishedAt": "2026-12-20T07:50:05+09:00",
+          "contentHash": "25c4021b21425c0e7aebf54a18cf960b38b430e2304821357f886b2197d11568"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "path": "2026-12-19.json",
+      "count": 3,
+      "sha256": "5200f14667de21faf19c5617326e29b03c4ac37e234ff016aac639553d44fcd2",
+      "entries": [
+        {
+          "date": "2026-12-19",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "12/19 코인 야간: BTC 21:02 4만7,130달러, ETH 주도 반등과 주간 ETF 유출의 간극",
+          "publishedAt": "2026-12-19T21:31:41+09:00",
+          "contentHash": "806a21463579c9fc39653e79d41858c32b0eb135778a330cb40795dae8828161"
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/19 코인 저녁: BTC 6,378만8천원·ETH 212만원, 반등과 ETF 순유출 공존",
+          "publishedAt": "2026-12-19T17:00:05+09:00",
+          "contentHash": "55a602484c23328d4a8eb1663190a60da23578406dd7ecb2a5eee7d28270aacb"
+        },
+        {
+          "date": "2026-12-19",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/19 코인 아침: BTC 마지막 검증 $44,311·ETH $1,439.73, ETF 유출과 주말 유동성",
+          "publishedAt": "2026-12-19T07:50:03+09:00",
+          "contentHash": "d1fa8bc5930d4df140d9e089389cd8f040f297c0a9f953e79aa9bc1b3b430a8b"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "path": "2026-12-18.json",
+      "count": 1,
+      "sha256": "0bf5880cfe5fd0ecd4c8981a67791761ce5143feb5f0623ef4e066b6c1a104da",
+      "entries": [
+        {
+          "date": "2026-12-18",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "12/18 코인 야간: BTC $44,513(-2.56%)·ETF 순유출, 전일 반등 일부 되돌림",
+          "publishedAt": "2026-12-18T21:30:05+09:00",
+          "contentHash": "d09d901a59714b8a5cd036222c2caa958157a28dc9959aa2c30dd0d7135aec1f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "path": "2026-12-17.json",
+      "count": 2,
+      "sha256": "3c4cf9d1280e83053d7fcb467a397600a182a2e274a7e679bb94da65f570a102",
+      "entries": [
+        {
+          "date": "2026-12-17",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/17 코인 저녁: 04:59 BTC $43,750·ETH $1,351 약세, 17시 시세 미확인",
+          "publishedAt": "2026-12-17T08:02:58.418Z",
+          "contentHash": "459e832dda40f9680c0f29499d8f3d855d485ed55632c921b7a547c7fda4e62d"
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/17 코인 아침: BTC $43,750(-3.64%)·ETH $1,351(-3.94%), 미국 주식 반등에도 약세",
+          "publishedAt": "2026-12-17T07:50:05+09:00",
+          "contentHash": "85989efbfae3f952add6f61d19bcc89cc62120a6db1b3e2223f348f982c6adad"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "path": "2026-12-16.json",
+      "count": 3,
+      "sha256": "a68794d2211d583f37c231c360babdd7e5a5ffaed4ebd3f90131ec15fd2bc693",
+      "entries": [
+        {
+          "date": "2026-12-16",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "12/16 코인 야간: 업비트 BTC 6,000만원·ETH 187.5만원, 저녁 달러 반등과 원화 약세 구분",
+          "publishedAt": "2026-12-16T21:30:05+09:00",
+          "contentHash": "af1c0220fc98aab4ed1da5fc5a1196ac2b18f822e43a07df763b24687671de9d"
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/16 코인 저녁: BTC $44,288(+1.37%)·ETH $1,388.96(+2.42%), 오후 반등과 높은 변동성",
+          "publishedAt": "2026-12-16T17:00:04+09:00",
+          "contentHash": "e982021463623f575f985d22fdd6f5bdd85ba83e1e819da60ea7753b83198bda"
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/16 코인 아침: 업비트 BTC 6,128만원(-0.71%)·ETH 189.6만원(+1.28%), 시간차 반등",
+          "publishedAt": "2026-12-16T07:50:04+09:00",
+          "contentHash": "fe2b559964b8718671c1e4e5e51eeda300770ad55679b69af16bf0bbcaf15407"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "path": "2026-12-15.json",
+      "count": 2,
+      "sha256": "b0272d43edc5895b19ce7c30a701f96c1ea3fb3a222589323fb8a2872fe5dbe0",
+      "entries": [
+        {
+          "date": "2026-12-15",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/15 코인 저녁: 업비트 BTC 6,004만원(-2.73%)·ETH 186만원(-0.64%), 위험회피",
+          "publishedAt": "2026-12-15T17:00:04+09:00",
+          "contentHash": "14567d40b419dda15273eaa3cd9cae2e30f20f34f328e2d7fc11c2a66dc4cfb0"
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/15 코인 아침: BTC $46,393(-3.27%)·ETH $1,425(-3.64%), 위험자산 동반 약세",
+          "publishedAt": "2026-12-15T07:50:05+09:00",
+          "contentHash": "28fb894f5deb66428dc6c1ead5cc92f811b17631b2c9fa437008d187f68fd774"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "path": "2026-12-14.json",
+      "count": 2,
+      "sha256": "e3822d25a002be9cd1950c19326ef91fcf3e773ad8cb70148eba8228fa53bd69",
+      "entries": [
+        {
+          "date": "2026-12-14",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/14 코인 저녁: 업비트 BTC 6,392.8만원·ETH 199.9만원, ETF 자금과 장중 혼조",
+          "publishedAt": "2026-12-14T17:00:05+09:00",
+          "contentHash": "2e042c46591ce32a5a391b4a560cb69ab6d1ff2bfa8d6f561f64a6652ac4fe6d"
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/14 코인 아침: BTC $48,012·ETH $1,479(03:00 KST), ETF 자금 차별화·주말 회복 점검",
+          "publishedAt": "2026-12-14T07:50:04+09:00",
+          "contentHash": "bc49a551cc822cba89d935ee88fb653b38295213d788d42e15456c0a4ddf5117"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "path": "2026-12-13.json",
+      "count": 2,
+      "sha256": "c7908d28ee478db70c5d825c8d6585424a616bf0783198b51af50920697fae04",
+      "entries": [
+        {
+          "date": "2026-12-13",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/13 코인 저녁: BTC 4.84만달러·KAIA 강세, ETF 자금 차별화와 Hylo 공격 분석",
+          "publishedAt": "2026-12-13T17:00:04+09:00",
+          "contentHash": "95e7f20a506ca474acfff340c22382c1176e401867445533c6c5508b06e69cb6"
+        },
+        {
+          "date": "2026-12-13",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/13 코인 아침: BTC ETF 주간 순유입 전환, 주말 가격 미확인·XRP·보안 이슈 점검",
+          "publishedAt": "2026-12-13T07:50:03+09:00",
+          "contentHash": "8b7ea1aca28af5d6bc4610a2e9cbc7f6dadd1f208cb576ee6b6928e2ae4045c4"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "path": "2026-12-12.json",
+      "count": 2,
+      "sha256": "f035cd7ae1b6182389793c88c7fb43766dcba9ec21385ee988721e380941fa99",
+      "entries": [
+        {
+          "date": "2026-12-12",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/12 코인 저녁: 새벽 급락 후 오전 BTC 4.74만달러 반등, ETF 순유출·Zcash NU8 점검",
+          "publishedAt": "2026-12-12T17:02:13+09:00",
+          "contentHash": "64597b7af5473bbf3283792bddadc6b7e9021f9eccd51192a6c195c35a61e5f1"
+        },
+        {
+          "date": "2026-12-12",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/12 코인 아침: 전일 BTC 4.6만 달러대 기록·ETF 수급 반전·Ledger 보안 경고",
+          "publishedAt": "2026-12-12T07:50:04+09:00",
+          "contentHash": "dd86ce3c4bc27f1b08a231c6f21666a1172773ff6734a58686443c967a3b0a99"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "path": "2026-12-11.json",
+      "count": 3,
+      "sha256": "6f7a545b65326ab00634b2fb66f407295b0b0395a3b75c985e5c41dc3d623db9",
+      "entries": [
+        {
+          "date": "2026-12-11",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "12/11 코인 야간: 업비트 BTC 6,363만5천원·ETH 197만9천원, 미국 개장 전 조심스러운 반등",
+          "publishedAt": "2026-12-11T21:30:00+09:00",
+          "contentHash": "4f28914469ff653886ff9ee40ec0abbaa075163bd6506949890172fd11f105a2"
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/11 코인 저녁: BTC 4.7만달러대 관측, CPI·긴축·위험자산 조정",
+          "publishedAt": "2026-12-11T17:00:05+09:00",
+          "contentHash": "c9c74fa1ca713f4e91dfc9ee243bd1c869f3fe704157b05bbbd0588e35de86c8"
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "코인 12/11 아침: BTC 4.8만 달러 하회 보도·미 CPI 3.7%와 AI주 급락의 여파",
+          "publishedAt": "2026-12-11T07:50:05+09:00",
+          "contentHash": "fff627ab08743f56da737b2b59598ad2cdad7d6fea5567fa63697093c6488f0d"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "path": "2026-12-10.json",
+      "count": 3,
+      "sha256": "a2ccdf80665ae90d6267a94d227ab8041dc805a58a92fd0a218f09224c6b35ab",
+      "entries": [
+        {
+          "date": "2026-12-10",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "코인 12/10 야간: BTC 5만달러 재이탈 보도, FOMC 뒤 CPI·미국장 앞둔 변동성",
+          "publishedAt": "2026-12-10T21:30:05+09:00",
+          "contentHash": "6c8faf50610f5200a31d2ca2444190cd1b8a3af5f5a04c0605edd399cc443ef5"
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "코인 저녁: FOMC 직후 BTC 약 $49,400·ETH 약 $1,470…17시 동시 시세 미확인, 긴축·ETF 수급 점검",
+          "publishedAt": "2026-12-10T17:00:05+09:00",
+          "contentHash": "a43925db040448586e202e5efebc61d9af6cdc7b5ab8a0dfef7fabbc4d25a7bf"
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "코인 12/10 아침: 연준 25bp 인상 직후 BTC 약 $49,400·ETH 약 $1,470…반등분 일부 반납",
+          "publishedAt": "2026-12-10T07:50:04+09:00",
+          "contentHash": "05e6b97246d74608c1586adf2517b268f1f8183bea7eded2709cb7bd2aebd141"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "path": "2026-12-09.json",
+      "count": 3,
+      "sha256": "12633d1c12484575589e151e19b3539d75bc2eff5bf8195a8babf39b37ca6052",
+      "entries": [
+        {
+          "date": "2026-12-09",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "코인 야간: BTC $48,627·ETH $1,444…저녁 후 BTC 상승, FOMC 대기",
+          "publishedAt": "2026-12-09T21:30:05+09:00",
+          "contentHash": "205e9233d6d0dd08f59327d0dffce5e476828f5c8ca613db66bee53d0020fc52"
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "코인 저녁: BTC $48,337·ETH $1,440…오전 혼조 뒤 BTC 반등, FOMC 변동성 경계",
+          "publishedAt": "2026-12-09T17:00:05+09:00",
+          "contentHash": "7bddf62e71ae52fa22761f4562a157097009b0f9e49b55f063b2bf3c3686c36f"
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "코인 12/9 아침: BTC $47,526·ETH $1,434…FOMC 앞두고 24시간 약세, SOL 선방",
+          "publishedAt": "2026-12-09T11:59:21+09:00",
+          "contentHash": "f41211583c879cfa16a99f0db62f99bcbdc2f28c37e6722af7523b03eef20bba"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "path": "2026-12-08.json",
+      "count": 3,
+      "sha256": "573227f8dfb97b7cb8271de1814beb3385781da314ca25d7fa35fe7fc0726d24",
+      "entries": [
+        {
+          "date": "2026-12-08",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "코인 야간: BTC $47,964·ETH $1,457…저녁 이후 반등, 연준 대기",
+          "publishedAt": "2026-12-08T21:30:05+09:00",
+          "contentHash": "0bb168ce8357f33eabb205db8c0e2cfab15ad33bab937e54dc2c125a1e76f484"
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "코인 저녁: BTC $47,603·ETH $1,441…SOL 반등, 미국 연준·보안 우려 지속",
+          "publishedAt": "2026-12-08T08:03:07.032Z",
+          "contentHash": "051ee92cc5dcba303b8404ffaa07a9d897170291cc4fca64e7db8cbebdb74604"
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "코인 아침: BTC 6,430만원대·SOL 약세, 미국 기술주 하락과 연준 경계",
+          "publishedAt": "2026-12-08T08:08:00+09:00",
+          "contentHash": "a5e97cb0346ba855f3d7ddd7dbaee38f728d9da460f698843d90afa83e315aac"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "path": "2026-12-07.json",
+      "count": 4,
+      "sha256": "40ba8637e0818b89acd983ea63973baccc2c1603ef2237b62e3be8890d58cdb6",
+      "entries": [
+        {
+          "date": "2026-12-07",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "코인 야간: BTC 4만6천달러대로 반등폭 축소, 미국 개장·연준 대기",
+          "publishedAt": "2026-12-07T14:00:51.429Z",
+          "contentHash": "d71189956fcf6c9aab953af8ff36b6f06826931bfedb0b6d7389b504a5c3f1c6"
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "코인 저녁: BTC 6,544만원·ETH 203만원대, 보안 공포 뒤 반등…ETF·미국장 검증은 아직",
+          "publishedAt": "2026-12-07T18:00:04+09:00",
+          "contentHash": "6f0a49074310ad4b39f94c7250a7eafbeb13623cfcb22f6d2096f2ea0d59ea56"
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "lunch",
+          "slotLabel": "점심",
+          "title": "코인 점심: BTC 6,433만원·ETH 201만원…반등 유지하나 오전 대비 추세 확정은 신중",
+          "publishedAt": "2026-12-07T03:47:08.217Z",
+          "contentHash": "3422ee03a0c1a8c6e696a9e0c1531283d1d519a8af9900f9886d9c2432285bbb"
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "비트코인 4만6천 달러대 유지…급락 후 반등세 둔화, ETF 유출과 연준 일정 주목",
+          "publishedAt": "2026-12-07T08:00:05+09:00",
+          "contentHash": "33f80e05c31693e95a2205d9ecb367631993fdd100c05a7862214a869aef3407"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "path": "2026-12-06.json",
+      "count": 2,
+      "sha256": "39cd4ea912b1ce7961136fb9f5819572249f80e9175b0e0b9ae956772a6a8694",
+      "entries": [
+        {
+          "date": "2026-12-06",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "비트코인 4만6천 달러대로 반등…숏 청산·현물 매수 유입, ETF 유출과 보안 불확실성은 지속",
+          "publishedAt": "2026-12-06T14:00:00Z",
+          "contentHash": "ca3c36b6b43cbd982c79afc79e45b7e20487e25750ebac8c9d30523cd8fb77b0"
+        },
+        {
+          "date": "2026-12-06",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "비트코인 4만3천 달러대 부분 반등…극단적 공포 지속, ETF 유출·양자내성 대응 주목",
+          "publishedAt": "2026-12-05T23:14:35Z",
+          "contentHash": "63c1f2f0bc595b5951f94bd3cefab6bff47d33a1acb25c7be52c7ce1fc9b58e7"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "path": "2026-12-05.json",
+      "count": 4,
+      "sha256": "372efd218ee7d11f33b426626416a76c7a0575af94faab2714e8add592cd9c32",
+      "entries": [
+        {
+          "date": "2026-12-05",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "비트코인 4만2천 달러 부근…저녁 이후 추가 급락, 강제청산 33억 달러",
+          "publishedAt": "2026-12-05T14:12:23Z",
+          "updatedAt": "2026-12-05T14:12:23Z",
+          "contentHash": "1e591ab2233da2a4bea2a537f96e6d9adddbd1f5cfda97477d550a92542de208"
+        },
+        {
+          "date": "2026-12-05",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "비트코인 4만5천달러대…급락 뒤 반등에도 ETF 유출·거래소 매도 압력은 지속",
+          "publishedAt": "2026-12-05T09:06:11Z",
+          "updatedAt": "2026-12-05T09:06:11Z",
+          "contentHash": "6a462d9f062305f830ecec3bfa0395c0e45a8e9eeb9cbd5cf0370c89ba7a18f8"
+        },
+        {
+          "date": "2026-12-05",
+          "slot": "lunch",
+          "slotLabel": "점심",
+          "title": "비트코인 4만3천달러대 보도…13만3천 BTC 거래소 유입과 연쇄 청산의 의미",
+          "publishedAt": "2026-12-05T03:43:07Z",
+          "updatedAt": "2026-12-05T03:59:51Z",
+          "contentHash": "fe1a0ff6c2a66e9a703641749c8f7d3ce9d55f499a7007b6ecfd8c1f0abdc3d5"
+        },
+        {
+          "date": "2026-12-05",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "비트코인 4만5천달러 하회 보도…양자내성 보안 전환과 ETF 자금 유출, 주말 변동성",
+          "publishedAt": "2026-12-04T23:02:48Z",
+          "updatedAt": "2026-12-05T03:59:51Z",
+          "contentHash": "1cff4fc4162003491c270b0ec2252362343d27cee856af0973f6f1a3f0d437c0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "path": "2026-12-04.json",
+      "count": 1,
+      "sha256": "525f206e4ff0f51ea598a1cdf3508ef66784e1a2b06d207f0f313f23bc52824c",
+      "entries": [
+        {
+          "date": "2026-12-04",
+          "slot": "night",
+          "slotLabel": "야간",
+          "title": "비트코인 5만 달러 위협…암호 안전성 우려·ETF 순유출과 미국 고용 충격",
+          "publishedAt": "2026-12-04T16:07:35Z",
+          "contentHash": "681a4976b3c9c565c1fb028f26a1120c0fac4273d5c647a9d8c8ab3c15011361"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "path": "2026-12-03.json",
+      "count": 2,
+      "sha256": "a272061f31e61f690c8a72992aae84a97a11d3270483b99c9528d9a719f702b4",
+      "entries": [
+        {
+          "date": "2026-12-03",
+          "slot": "lunch",
+          "title": "비트코인 5만9000달러 아래…국내 코인 과세 유예에도 글로벌 매수세는 약하다",
+          "publishedAt": "2026-12-03T05:38:12Z",
+          "contentHash": "4dff42da0df702ac9effe3ba592bb5050b497839ad953861b62ce929ebc0d4ba"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "비트코인 6만 달러 재이탈…ETF 10거래일 연속 자금 유출, 왜 반등이 오래가지 않을까?",
+          "publishedAt": "2026-12-03T07:35:13+09:00",
+          "updatedAt": "2026-12-02T22:43:31Z",
+          "contentHash": "dcb832ca0ac8ac9d6d59848e2c876f4661fa0937a6f9f29fed5a6a726ed68d9e"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "path": "2026-12-02.json",
+      "count": 1,
+      "sha256": "b23670ac96acb77b4c7a45b64af18a0e159b599683cee842461ebd8161d26015",
+      "entries": [
+        {
+          "date": "2026-12-02",
+          "title": "비트코인은 왜 반도체주 상승에도 약세일까? 6만 달러를 둘러싼 자금 유출과 금리 부담",
+          "publishedAt": "2026-12-02T23:14:30+09:00",
+          "contentHash": "1c571a68a0227964ebc2d2ed37e8ba25d953e143ed56ec4b0b963074e943c250"
+        }
+      ]
+    }
+  ]
+}

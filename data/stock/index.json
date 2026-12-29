@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "legacyBridge": true,
+  "days": [
+    {
+      "date": "2026-12-29",
+      "path": "2026-12-29.json",
+      "count": 1,
+      "sha256": "14f5db8a39413ffc34487399531045ba6ccbbaba302c9a78df688b08257afbeb",
+      "entries": [
+        {
+          "date": "2026-12-29",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/29 국내주식 아침: 코스피 전일 5,139.09(-2.05%), 미국 3대 지수 약세와 배당락 변수",
+          "publishedAt": "2026-12-29T07:50:05+09:00",
+          "contentHash": "233ba420e904de210596a8d045e4519c7d239313e4d0f769ac944b83b3f439ea"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "path": "2026-12-25.json",
+      "count": 1,
+      "sha256": "8c049a71d70e4c5a254eb3b54ea581ab5735e131e722f169bfa00065435446a5",
+      "entries": [
+        {
+          "date": "2026-12-25",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/25 국내주식 아침: 성탄절 휴장, 12/24 코스피 5,246.43 마감·28일 배당 기준일 변수",
+          "publishedAt": "2026-12-25T07:50:05+09:00",
+          "contentHash": "ab138aa4922405d793f3234ca5b21678d7e23dff5cd07a25407192520bb55d15"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "path": "2026-12-24.json",
+      "count": 1,
+      "sha256": "6b41706e7066118e27decd939fbe91f4c2cc95cd5a114520a0f34550d119ad8e",
+      "entries": [
+        {
+          "date": "2026-12-24",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/24 국내주식 마감: 코스피 5,246.43(+0.44%), 코스닥 737.23(-0.45%)",
+          "publishedAt": "2026-12-24T17:00:05+09:00",
+          "contentHash": "53c50dc65f700dbab17f50f3c8452e5763b60fcad2694536641c47a644a6f640"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "path": "2026-12-23.json",
+      "count": 2,
+      "sha256": "09ce87e944f20a466fd1e3b8e7d4655b5fbeb5dbfbbe3fd96a73f9b59f35c03d",
+      "entries": [
+        {
+          "date": "2026-12-23",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/23 국내주식 마감: 코스피 5,223.44(+0.97%), 코스닥 740.53(-0.50%)",
+          "publishedAt": "2026-12-23T17:05:09+09:00",
+          "contentHash": "636bcfde2412dda30de4e462e2539c301eac24c5032a59ae3b2dd9410d05d3d7"
+        },
+        {
+          "date": "2026-12-23",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/23 국내주식 아침: 코스피 5,173.41·-2.21%, 반도체 약세와 PCE 대기",
+          "publishedAt": "2026-12-23T07:50:03+09:00",
+          "contentHash": "aa2bb79c7f5b0801670c98b61857ca87692d3b0cd1d8a96d9d356befb5438322"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "path": "2026-12-22.json",
+      "count": 2,
+      "sha256": "88c8d404579f126d35f9709b1b4e9f348bd1c9145c1f61e350491ed23c426cae",
+      "entries": [
+        {
+          "date": "2026-12-22",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/22 국내주식 마감: 미 반도체 대중 규제 충격, 코스피·코스닥 약세",
+          "publishedAt": "2026-12-22T17:00:01+09:00",
+          "contentHash": "3ec0bf2a6f1fb79b2895213edafc4e863e1ea2222107f35e984cf44f2fce7eca"
+        },
+        {
+          "date": "2026-12-22",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/22 국내주식 아침: 코스피 5,290.34(+2.72%)·반도체 수출 급증, 외국인 매도 주의",
+          "publishedAt": "2026-12-22T07:50:05+09:00",
+          "contentHash": "fe51b0523a339571e53eeac7d82c7b0d51008eb56523fe1cd913618fec541812"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "path": "2026-12-17.json",
+      "count": 2,
+      "sha256": "b6f9051f262c6b834fc11c5e15e73799349951df320a1caa0c05f7bfba6f316e",
+      "entries": [
+        {
+          "date": "2026-12-17",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/17 국내주식 마감: 코스피 5,153.66(+2.26%), 코스닥 743.46(+1.49%)",
+          "publishedAt": "2026-12-17T08:02:58.418Z",
+          "contentHash": "0129694496a3f1783895e5ac9c0dccf2d2b8852f559a5d1a5a5292b1cbb85567"
+        },
+        {
+          "date": "2026-12-17",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/17 국내주식 아침: 미국 나스닥 +1.48% 반도체 반등, 전일 코스피 5,039.69와 환율 위험",
+          "publishedAt": "2026-12-17T07:50:05+09:00",
+          "contentHash": "1520871be3af28c269b9fc25f269344f788cab855079ddcaf6927743dc5e8e96"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "path": "2026-12-16.json",
+      "count": 2,
+      "sha256": "f65f74ee9c3977031669c4d52832902e57204922494317b236faabb87c264ebc",
+      "entries": [
+        {
+          "date": "2026-12-16",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/16 국내주식 마감: 코스피 5,039.69(+0.59%) 반전·코스닥 732.52(-1.08%), 외국인 매도 지속",
+          "publishedAt": "2026-12-16T17:00:04+09:00",
+          "contentHash": "f0dd45687209d7059fe1993ed13f9f44320edcf91b2e87216d3b919665c65a57"
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/16 국내주식 아침: 미국 S&P -1.30%·전일 코스피 5,010, 외국인 수급 관찰",
+          "publishedAt": "2026-12-16T07:50:04+09:00",
+          "contentHash": "e50635c752b61432ce77584566306c4d75802a56f4e05632f8d1107f7dfc05d2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "path": "2026-12-15.json",
+      "count": 2,
+      "sha256": "a0abd61551049c06e8e2bdc4c722b5d2b5344aa9bd2bed419db4ca104b828875",
+      "entries": [
+        {
+          "date": "2026-12-15",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/15 국내주식 마감: 코스피 5,010.04(-2.36%)·코스닥 740.52(+0.86%), 외국인 2.8조 매도",
+          "publishedAt": "2026-12-15T17:00:04+09:00",
+          "contentHash": "e49ae9cf7bd86d729490889972fb7a93c4e639d85e921d89aa8beef9c65c8ecc"
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/15 국내주식 아침: 미 나스닥 -1.18%·코스피 전일 5,131.24, 반도체 외국인 수급 시험",
+          "publishedAt": "2026-12-15T07:50:05+09:00",
+          "contentHash": "e2307dff8817652d0ec075826ca57012d93d95a20cf3fa314cab235782154e33"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "path": "2026-12-14.json",
+      "count": 2,
+      "sha256": "0025cfa4d1163e0a5cd23b40f81bdb4239c8cc044f41a0fa7c4dfe71666645c3",
+      "entries": [
+        {
+          "date": "2026-12-14",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/14 국내주식 마감: 코스피 5,131.24(+1.32%)·코스닥 734.17(+3.71%), 외국인 매도 지속",
+          "publishedAt": "2026-12-14T17:00:05+09:00",
+          "contentHash": "720616119a5ae1fb97e109120a1ceb3a07914f7bba2576a414434fad75db01d1"
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/14 국내주식 아침: 미국 나스닥 +1.09% 반등, 코스피 5,000선 방어와 반도체 수급 관찰",
+          "publishedAt": "2026-12-14T07:50:04+09:00",
+          "contentHash": "9939096e1255552db83a0193aefb1bf061be8e79644399eb5cb15e060175890b"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "path": "2026-12-11.json",
+      "count": 2,
+      "sha256": "17949b9685fabc3379035068f608454be18d5d28c8ab492e92b20122692c4b00",
+      "entries": [
+        {
+          "date": "2026-12-11",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/11 국내주식 마감: 코스피 -5.36%·코스닥 -3.53%, 외국인 3.42조원 매도",
+          "publishedAt": "2026-12-11T17:00:05+09:00",
+          "contentHash": "fccc8470011b26d4c59b502b07d1cb39c9126279795af9b9babcacdc6e1f3c20"
+        },
+        {
+          "date": "2026-12-11",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "12/11 국내주식 아침: 미 3대지수 약 3% 급락·SOX -4.7%…반도체와 원화 수급 경계",
+          "publishedAt": "2026-12-11T07:50:05+09:00",
+          "contentHash": "582aa4fba83bdfec679af4ea5d51122ec0171df647038a3e7684e91f48405ec1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "path": "2026-12-10.json",
+      "count": 2,
+      "sha256": "f13dbe75b3d0f4aa63be951078152b884bc3ba2269911fd751146010417c3e9a",
+      "entries": [
+        {
+          "date": "2026-12-10",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "코스피 5,351.09(+1.71%)·코스닥 733.78(+1.26%) 반등…반도체 강세에도 외국인 5일 연속 매도",
+          "publishedAt": "2026-12-10T17:00:05+09:00",
+          "contentHash": "5824489aa5e54b4247fc7d2afe1e02b87aa5ce734e8e5124ae70d2ba4fbfd8d2"
+        },
+        {
+          "date": "2026-12-10",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "국내 12/10 개장 전: 미 연준 25bp 인상, 나스닥 +0.16%·반도체 +3.29%…코스피 방향성 탐색",
+          "publishedAt": "2026-12-10T07:50:04+09:00",
+          "contentHash": "4292eb703d027362c84392adcb4b03625fc63d0954b66f0ccfe9514aadcbbbd3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "path": "2026-12-09.json",
+      "count": 2,
+      "sha256": "602508c03a7c078c0c39e6f221f32133c1db3da3cbb262b6cc0ff3d5c3cf1081",
+      "entries": [
+        {
+          "date": "2026-12-09",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "코스피 5,260.88(-1.27%)·코스닥 724.63(-0.67%)…외국인·기관 매도와 반도체 약세",
+          "publishedAt": "2026-12-09T17:00:05+09:00",
+          "contentHash": "6ee0763199af5cd1450484a4ed91c7fb55368fc533a789a91feb628b77911408"
+        },
+        {
+          "date": "2026-12-09",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "국내 12/9 아침: 미국 기술주 반등에도 엔비디아·FOMC 경계…코스피 변동성 주의",
+          "publishedAt": "2026-12-09T11:59:21+09:00",
+          "contentHash": "fef66fdaf33cf447584b8421ed7221c02416c76370a7e7e3ef9735f1e8021cbf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "path": "2026-12-08.json",
+      "count": 2,
+      "sha256": "134cfb93b25e5f3b263f318d87754464b98f43cf3517a579ec9f667145c08fde",
+      "entries": [
+        {
+          "date": "2026-12-08",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "코스피 5,328.41(+2.00%)·코스닥 729.53(+3.15%) 반등…외국인 매도에도 기관·법인 매수",
+          "publishedAt": "2026-12-08T08:03:06.049Z",
+          "contentHash": "d55ef246db9df154fe48fd5527246fa7f71bd9f7ecad61d2bf4b61c225acfdd9"
+        },
+        {
+          "date": "2026-12-08",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "미국 나스닥 -1.49%·반도체지수 급락…코스피 12월 8일 개장 전 경계",
+          "publishedAt": "2026-12-08T07:50:00+09:00",
+          "contentHash": "7bed26f09643c717408e8ad863dca50f01f72104babf88863755edeabcf5cdb5"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "path": "2026-12-07.json",
+      "count": 3,
+      "sha256": "dd74a1f603ca4939e59e663676857186b618c52e51dc1b54d17ca53a54ef2439",
+      "entries": [
+        {
+          "date": "2026-12-07",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "코스피 5,223.94 하락 마감…AI 경계와 외국인 매도, 원화는 강세",
+          "publishedAt": "2026-12-07T08:00:50.869Z",
+          "contentHash": "0934d45673152b41a61171827a23a50cf910a8672280182392328ce31110c903"
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "midday",
+          "slotLabel": "장중",
+          "title": "코스피 5,128선 급락 뒤 5,280선 반등…외국인 5,130억 순매도 지속",
+          "publishedAt": "2026-12-07T03:31:30Z",
+          "contentHash": "e402b429e76cf8c1b12097006c80fc5449a62a5b60d4254c516574fff6307ce2"
+        },
+        {
+          "date": "2026-12-07",
+          "slot": "morning",
+          "slotLabel": "아침",
+          "title": "미국 나스닥 2.4% 급락·고용 6천 명 감소…코스피 개장 전 AI·반도체 변동성 경계",
+          "contentHash": "8480f0281b0f1acf45928736ecc2af41c0ea8c31b8038e2a0f1682a6047baa44"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "path": "2026-12-04.json",
+      "count": 3,
+      "sha256": "b9ca32690355fc4177451ccead36391cee32c4e057f5da5b85db8d81abf20172",
+      "entries": [
+        {
+          "date": "2026-12-04",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "AI 수익성 우려에 코스피 5% 급락…오전 상승에서 외국인 순매도로",
+          "publishedAt": "2026-12-04T08:03:20Z",
+          "contentHash": "f567aad674d065d6bec595246d34182c49f89e2a3a3fd004035564f3a7123b4c"
+        },
+        {
+          "date": "2026-12-04",
+          "slot": "midday",
+          "slotLabel": "장중",
+          "title": "코스피 5,682선에서 5,461로 하락 전환…반도체 훈풍보다 차익실현이 강해진 오전",
+          "publishedAt": "2026-12-04T03:32:21Z",
+          "contentHash": "b95aa87b88a106e28f9a61e42186034d8913ec1ffc8c14016e44254954adc9df"
+        },
+        {
+          "date": "2026-12-04",
+          "slot": "morning",
+          "title": "엔비디아 약세에도 반도체지수 3.90% 반등…오늘 밤 미국 고용보고서가 변수",
+          "publishedAt": "2026-12-03T22:52:26Z",
+          "contentHash": "8372f1b17c8427d842ef78fb5864f23a5a226e1e93ef7292bd3acb6e63e824bd"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "path": "2026-12-03.json",
+      "count": 3,
+      "sha256": "77eefa26550909c6a59bbaec5d9d8f707b8b18148de33c9a38089a084c010e06",
+      "entries": [
+        {
+          "date": "2026-12-03",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "코스피 5,500선 회복…미국 반도체 약세에도 국내 전력·반도체주가 오른 이유",
+          "publishedAt": "2026-12-03T08:03:18Z",
+          "contentHash": "cdeea42d4fda9da0c118f2519d7c9d52c112224a7ee1450517eb06312bbd7073"
+        },
+        {
+          "date": "2026-12-03",
+          "slot": "lunch",
+          "title": "미국 반도체주가 떨어졌는데 한국 반도체주는 급등했다",
+          "publishedAt": "2026-12-03T05:38:08Z",
+          "contentHash": "eb27f5dfab0f5bdaba351a84096891ec80d37ed3f9455d185b89ff78471b97e7"
+        },
+        {
+          "date": "2026-12-03",
+          "slot": "morning",
+          "title": "엔비디아 3% 하락에도 다우지수 상승…투자자들의 관심이 달라졌다",
+          "publishedAt": "2026-12-03T07:35:10+09:00",
+          "updatedAt": "2026-12-03T07:02:42Z",
+          "contentHash": "bd4e67f6887865769703f9175e2469a32ed0c82238938dff3829319a03cd8b44"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "path": "2026-12-02.json",
+      "count": 1,
+      "sha256": "72ddaffddcf878ed7d00178178e5b40223b985da5778695b6a535f49d0b2a79f",
+      "entries": [
+        {
+          "date": "2026-12-02",
+          "title": "미국 AI 투자 지속 기대감에 한국 반도체주 상승…코스피 5거래일 연속 반등",
+          "publishedAt": "2026-12-02T22:50:14+09:00",
+          "updatedAt": "2026-12-02T23:05:02+09:00",
+          "contentHash": "6039716c990201efb24c387a09c11704f9ddda82bb5d00e4d05b5fa9a6d0c457"
+        }
+      ]
+    }
+  ]
+}
