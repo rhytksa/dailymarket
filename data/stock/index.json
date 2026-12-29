@@ -5,9 +5,17 @@
     {
       "date": "2026-12-29",
       "path": "2026-12-29.json",
-      "count": 1,
-      "sha256": "14f5db8a39413ffc34487399531045ba6ccbbaba302c9a78df688b08257afbeb",
+      "count": 2,
+      "sha256": "0b55edf332419828c7b6e91a4ee2f69dfb2f24bcfe8d91d01423f3853eee1833",
       "entries": [
+        {
+          "date": "2026-12-29",
+          "slot": "close",
+          "slotLabel": "마감",
+          "title": "12/29 국내주식 마감: 코스피 5,238.44(+1.93%)·코스닥 761.80(+3.27%), 개인 매수 전환",
+          "publishedAt": "2026-12-29T17:00:05+09:00",
+          "contentHash": "4b3e76fdb8b3b0a2acb9d3c639115f5fbf38e9ba1ca44763ebc29417b0d7d2af"
+        },
         {
           "date": "2026-12-29",
           "slot": "morning",

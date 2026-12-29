@@ -5,9 +5,17 @@
     {
       "date": "2026-12-29",
       "path": "2026-12-29.json",
-      "count": 1,
-      "sha256": "b950d32c56166edc2da05350194fd6f1da802b7cbccb300ab038bdcb11be8b28",
+      "count": 2,
+      "sha256": "15316e96bd4e3e55e863cccd41c93a988f9a971f81655d2a1cc6468908efddf6",
       "entries": [
+        {
+          "date": "2026-12-29",
+          "slot": "evening",
+          "slotLabel": "저녁",
+          "title": "12/29 코인 저녁: BTC 15시 $49,035(+1.33%)·ETH $1,575.53, 오전 약세 뒤 회복",
+          "publishedAt": "2026-12-29T17:00:05+09:00",
+          "contentHash": "3383bde2a7212eba18518223e562f27d0e7a2ac0f9d59149077e7b6c4a4d10d8"
+        },
         {
           "date": "2026-12-29",
           "slot": "morning",
